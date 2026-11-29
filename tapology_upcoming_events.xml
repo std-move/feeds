@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.tapology.com/fightcenter?group=major&amp;schedule=upcoming&amp;sport=all</id>
     <title>Tapology - upcoming events</title>
-    <updated>2026-11-29T00:01:13.701Z</updated>
+    <updated>2026-11-29T07:58:23.302Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.tapology.com/favicon.ico</icon>
     <entry>
@@ -14,7 +14,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149192-u-next-boxing-7">U Next Boxing 7</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-11-28 23:00:00 -0500">in 4 hours</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-11-28 23:00:00 -0500">3 hours ago</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -30,19 +30,19 @@
 </td>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ONE Friday Fights 181 — 2026-12-04 06:30:00 -0500]]></title>
-        <id>link-f5b6d43da63dd88054248dd3e641ae88</id>
-        <link href="https://www.tapology.com/fightcenter/events/147741-one-friday-fights-181"/>
-        <updated>2026-11-21T20:39:42.039Z</updated>
+        <title type="html"><![CDATA[BFL 89 — 2026-12-03 19:00:00 -0500]]></title>
+        <id>link-82ebf2e20e624af8d89e2cd310a2a57c</id>
+        <link href="https://www.tapology.com/fightcenter/events/148161-bfl-89"/>
+        <updated>2026-11-29T07:55:48.470Z</updated>
         <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
-<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147741-one-friday-fights-181">ONE Friday Fights 181</a>
+<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/148161-bfl-89">BFL 89</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-04 06:30:00 -0500">in 5 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-03 19:00:00 -0500">in 4 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ACA 210 — 2026-12-04 08:00:00 -0500]]></title>
+        <title type="html"><![CDATA[ACA 210 — 2026-12-04 05:00:00 -0500]]></title>
         <id>link-7c67fe00a3c55ee6196c1bce1b5ee291</id>
         <link href="https://www.tapology.com/fightcenter/events/149253-aca-210-myrzabekov-vs-tumenov"/>
         <updated>2026-11-21T20:39:42.039Z</updated>
@@ -50,7 +50,19 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149253-aca-210-myrzabekov-vs-tumenov">ACA 210</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-04 08:00:00 -0500">in 5 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-04 05:00:00 -0500">in 5 days</abbr>
+</td>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CFFC 162 — 2026-12-04 18:00:00 -0500]]></title>
+        <id>link-4c64a1a4a801ac1fe0d81c89d782a3e3</id>
+        <link href="https://www.tapology.com/fightcenter/events/149322-cffc-162"/>
+        <updated>2026-11-29T07:55:48.470Z</updated>
+        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
+<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149322-cffc-162">CFFC 162</a>
+</td>
+<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
+<abbr class="no-underline" data-controller="timeago" title="2026-12-04 18:00:00 -0500">in 5 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -78,7 +90,7 @@
 </td>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cage Warriors 216 — 2026-12-05 11:00:00 -0500]]></title>
+        <title type="html"><![CDATA[Cage Warriors 216 — 2026-12-05 13:00:00 -0500]]></title>
         <id>link-1aff3d203aeaba7b75009ea24eb87abf</id>
         <link href="https://www.tapology.com/fightcenter/events/147408-cage-warriors"/>
         <updated>2026-11-28T17:10:27.742Z</updated>
@@ -86,19 +98,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147408-cage-warriors">Cage Warriors 216</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-05 11:00:00 -0500">in 6 days</abbr>
-</td>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Benavidez vs. Cieslak — 2026-12-05 16:00:00 -0500]]></title>
-        <id>link-cf52ccaca29c44cc7d98f2f61e77a0d8</id>
-        <link href="https://www.tapology.com/fightcenter/events/147142-benavidez-vs-cirslak"/>
-        <updated>2026-11-28T23:58:27.471Z</updated>
-        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
-<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147142-benavidez-vs-cirslak">Benavidez vs. Cieslak</a>
-</td>
-<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-05 16:00:00 -0500">in 6 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-05 13:00:00 -0500">in 6 days</abbr>
 </td>]]></content>
     </entry>
 </feed>
