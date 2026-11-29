@@ -2,14 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gitflic.ru/project/magnolia1234/bpc_uploads/commit?branch=main</id>
     <title>gitflic magnolia1234 bpc_uploads</title>
-    <updated>2026-11-29T07:58:23.333Z</updated>
+    <updated>2026-11-29T17:12:08.025Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://gitflic.ru/project/magnolia1234/bpc_uploads/favicon.ico</icon>
     <entry>
         <title type="html"><![CDATA[Release latest]]></title>
-        <id>link-7d75f6e9ebb294e31e89b9e6d2a52193</id>
-        <link href="https://gitflic.ru/project/magnolia1234/bpc_uploads/commit/b4e81651adb58f17a4a64e835361b57a1cd606ba"/>
-        <updated>2026-11-28T17:10:27.742Z</updated>
-        <content type="html"><![CDATA[<div class="commit-message"><a href="/project/magnolia1234/bpc_uploads/commit/b4e81651adb58f17a4a64e835361b57a1cd606ba" class="commit-message__content" tag="a">Release latest</a></div><div class="commit-user"><div class="mr-1"><img height="20px" width="20px" src="/static/image/avatar.jpg" class="rounded-circle"></div><div class="f6 text-gray min-width-0"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class="text-muted ml-1">10:05:03</small></div></div>]]></content>
+        <id>link-d8085013181542a40a8a5f354d6d4654</id>
+        <link href="https://gitflic.ru/project/magnolia1234/bpc_uploads/commit/5cf1f18eb281dacda740599fe4752a182630908d"/>
+        <updated>2026-11-29T17:09:43.000Z</updated>
+        <content type="html"><![CDATA[<div class="commit-message"><a href="/project/magnolia1234/bpc_uploads/commit/5cf1f18eb281dacda740599fe4752a182630908d" class="commit-message__content" tag="a">Release latest</a></div><div class="commit-user"><div class="mr-1"><img height="20px" width="20px" src="/static/image/avatar.jpg" class="rounded-circle"></div><div class="f6 text-gray min-width-0"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class="text-muted ml-1">10:51:56</small></div></div>]]></content>
     </entry>
 </feed>
