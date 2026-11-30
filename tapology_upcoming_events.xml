@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.tapology.com/fightcenter?group=major&amp;schedule=upcoming&amp;sport=all</id>
     <title>Tapology - upcoming events</title>
-    <updated>2026-11-29T17:12:07.988Z</updated>
+    <updated>2026-11-30T00:46:23.266Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.tapology.com/favicon.ico</icon>
     <entry>
@@ -26,7 +26,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/148161-bfl-89">BFL 89</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-03 19:00:00 -0500">in 4 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-03 19:00:00 -0500">in 3 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -50,7 +50,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149322-cffc-162">CFFC 162</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-04 18:00:00 -0500">in 5 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-04 18:00:00 -0500">in 4 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -86,11 +86,11 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147408-cage-warriors">Cage Warriors 216</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-05 13:00:00 -0500">in 6 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-05 13:00:00 -0500">in 5 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Benavidez vs. Cieslak — 2026-12-05 16:00:00 -0500]]></title>
+        <title type="html"><![CDATA[Benavidez vs. Cieslak — 2026-12-05 15:00:00 -0500]]></title>
         <id>link-cf52ccaca29c44cc7d98f2f61e77a0d8</id>
         <link href="https://www.tapology.com/fightcenter/events/147142-benavidez-vs-cirslak"/>
         <updated>2026-11-29T17:09:43.000Z</updated>
@@ -98,7 +98,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147142-benavidez-vs-cirslak">Benavidez vs. Cieslak</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-05 16:00:00 -0500">in 6 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-05 15:00:00 -0500">in 5 days</abbr>
 </td>]]></content>
     </entry>
 </feed>
