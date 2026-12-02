@@ -4,6 +4,12 @@
 	"favicon": "https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico",
 	"elements": [
 		{
+			"id": "title-ffd1b87718c6d9b6d0c6bc7f281c1880",
+			"title": "Version 4.7.3",
+			"contents": "Released Dec 2, 2026 - 369.87 KB — Added the Rein wordmark next to the logo in the options header.",
+			"retrieved": 1796249038501
+		},
+		{
 			"id": "title-80df227343434a3a03d09b38ee8bce68",
 			"title": "Version 4.7.2",
 			"contents": "Released Nov 28, 2026 - 367.95 KB — Added automatic background license renewal so Premium stays active without needing to open the popup, and applied tier changes live to open YouTube tabs. Also fixed theater mode overriding manual exits, removed popup Premium flicker, and hardened privacy by keeping account/password storage keys out of YouTube page attributes.",
@@ -145,12 +151,6 @@
 			"id": "title-a365c4af96ad82b07e094e56de109528",
 			"title": "Version 4.3.64",
 			"contents": "Released Oct 22, 2025 - 333.8 KB — fix the setting to end-of-video suggestions",
-			"retrieved": 1789096642064
-		},
-		{
-			"id": "title-c33c0f14925435fda4e949180bf08e57",
-			"title": "Version 4.3.63",
-			"contents": "Released Jul 13, 2025 - 333.38 KB — Fix the \"remove shorts from search results\" option",
 			"retrieved": 1789096642064
 		}
 	]

@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/</id>
     <title>RYS — Remove YouTube Suggestions versions</title>
-    <updated>2026-12-01T23:08:42.322Z</updated>
+    <updated>2026-12-02T22:07:16.577Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Version 4.7.3]]></title>
+        <id>title-ffd1b87718c6d9b6d0c6bc7f281c1880</id>
+        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
+        <updated>2026-12-02T22:03:58.501Z</updated>
+        <content type="html"><![CDATA[Released Dec 2, 2026 - 369.87 KB — Added the Rein wordmark next to the logo in the options header.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Version 4.7.2]]></title>
         <id>title-80df227343434a3a03d09b38ee8bce68</id>
@@ -173,12 +180,5 @@
         <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
         <updated>2026-09-11T03:17:22.064Z</updated>
         <content type="html"><![CDATA[Released Oct 22, 2025 - 333.8 KB — fix the setting to end-of-video suggestions]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Version 4.3.63]]></title>
-        <id>title-c33c0f14925435fda4e949180bf08e57</id>
-        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
-        <updated>2026-09-11T03:17:22.064Z</updated>
-        <content type="html"><![CDATA[Released Jul 13, 2025 - 333.38 KB — Fix the "remove shorts from search results" option]]></content>
     </entry>
 </feed>

@@ -4,6 +4,13 @@
 	"favicon": "https://liberation.travel/wp-content/uploads/2023/10/cropped-thumbnail-150x150.png",
 	"elements": [
 		{
+			"id": "link-9415fbf6bf98ada612bacb9190fbd876",
+			"title": "Liberation Travel Hacks 12/2026 (EN)",
+			"link": "https://liberation.travel/?na=view&id=86",
+			"contents": "<span class=\"newsletter-archive-date\" style=\"color: #888; margin-right: 10px;\">December 2, 2026</span><a href=\"https://liberation.travel/?na=view&amp;id=86\" target=\"_blank\">Liberation Travel Hacks 12/2026 (EN)</a>",
+			"retrieved": 1796249038501
+		},
+		{
 			"id": "link-5e1c26e55a8900ae05c75a2083e16f79",
 			"title": "Liberation Travel Hacks 11/2026 (EN)",
 			"link": "https://liberation.travel/?na=view&id=83",
@@ -53,6 +60,13 @@
 			"retrieved": 1780916112984
 		},
 		{
+			"id": "link-1cb5dc2d2f87cc979e3d1263419fbb08",
+			"title": "Liberation Travel Hacks 12/2026 (CZSK)",
+			"link": "https://liberation.travel/?na=view&id=85",
+			"contents": "<span class=\"newsletter-archive-date\" style=\"color: #888; margin-right: 10px;\">December 2, 2026</span><a href=\"https://liberation.travel/?na=view&amp;id=85\" target=\"_blank\">Liberation Travel Hacks 12/2026 (CZSK)</a>",
+			"retrieved": 1796249038501
+		},
+		{
 			"id": "link-329976dd4dba4e93c57ea1a814d05591",
 			"title": "Liberation Travel Hacks 11/2026 (CZSK)",
 			"link": "https://liberation.travel/?na=view&id=82",
@@ -100,6 +114,13 @@
 			"link": "https://liberation.travel/?na=view&id=66",
 			"contents": "<span class=\"newsletter-archive-date\" style=\"color: #888; margin-right: 10px;\">May 3, 2026</span><a href=\"https://liberation.travel/?na=view&amp;id=66\" target=\"_blank\">Liberation Travel Hacks 05/2026 (CZSK)</a>",
 			"retrieved": 1780916112984
+		},
+		{
+			"id": "link-9667921a41c5ce06e5d286027ff5e8cd",
+			"title": "Liberation Travel Hacks 12/2026 (ES)",
+			"link": "https://liberation.travel/?na=view&id=87",
+			"contents": "<span class=\"newsletter-archive-date\" style=\"color: #888; margin-right: 10px;\">December 2, 2026</span><a href=\"https://liberation.travel/?na=view&amp;id=87\" target=\"_blank\">Liberation Travel Hacks 12/2026 (ES)</a>",
+			"retrieved": 1796249038501
 		},
 		{
 			"id": "link-81d59162aa223ca465cedb95c17e8179",
