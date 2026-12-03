@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-03T08:32:58.665Z</updated>
+    <updated>2026-12-03T21:50:38.788Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
@@ -46,13 +46,6 @@
         <link href="https://en.wikipedia.org/wiki/East_to_West_(book)"/>
         <updated>2026-12-03T08:19:33.758Z</updated>
         <content type="html"><![CDATA[... that historian <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Arnold_J._Toynbee" title="Arnold J. Toynbee">Arnold J. Toynbee</a> <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/East_to_West_(book)" title="East to West (book)">travelled around the world in his late sixties</a></b> to visit the remains of civilizations that he had previously studied only through books?]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[a Filipino-American veteran]]></title>
-        <id>link-4134477103bcb167dc8e97b6425c0c1a</id>
-        <link href="https://en.wikipedia.org/wiki/Killing_of_Bert_Atienza"/>
-        <updated>2026-12-03T08:19:33.758Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Killing_of_Bert_Atienza" title="Killing of Bert Atienza">a Filipino-American veteran</a></b> died at a Norfolk Walmart following a confrontation with a Walmart employee?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Humankind 2]]></title>
