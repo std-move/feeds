@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hn.algolia.com/?dateRange=pastWeek&amp;page=0&amp;prefix=false&amp;query=&amp;sort=byPopularity&amp;type=story</id>
     <title>HN Algolia - 10 top stories (week)</title>
-    <updated>2026-12-03T08:23:09.911Z</updated>
+    <updated>2026-12-03T08:32:58.675Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://hn.algolia.com/favicon.ico</icon>
     <entry>
@@ -10,7 +10,7 @@
         <id>link-19bb9131ce48d360f14714c1509c8b55</id>
         <link href="https://news.ycombinator.com/item?id=50730738"/>
         <updated>2026-12-02T22:03:58.501Z</updated>
-        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50730738"><span>NSA advises immediate transition to post-quantum cryptography</span></a><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" class="Story_link">(https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50730738">2133 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=intunderflow"><span>intunderflow</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50730738">16 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50730738">1053 comments</a></span></div></div></div>]]></content>
+        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50730738"><span>NSA advises immediate transition to post-quantum cryptography</span></a><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" class="Story_link">(https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50730738">2144 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=intunderflow"><span>intunderflow</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50730738">17 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50730738">1060 comments</a></span></div></div></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Warren Buffett has died]]></title>
