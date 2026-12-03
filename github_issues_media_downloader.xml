@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/sunecz/Media-Downloader/issues</id>
     <title>sunecz Media-Downloader issues</title>
-    <updated>2026-12-02T22:07:16.600Z</updated>
+    <updated>2026-12-03T08:23:09.933Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
     <entry>
@@ -39,12 +39,6 @@
         <title type="html"><![CDATA[iPrima "Unable to extract information about episodes" po delší době běhu programu. Po restartu funguje.]]></title>
         <id>link-548abfffe4450b147fd6f049150bc9b0</id>
         <link href="https://github.com/sunecz/Media-Downloader/issues/86"/>
-        <updated>2026-08-17T16:26:42.677Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Problematický kontakt na webu]]></title>
-        <id>link-91cf4b71864376a1402c82b657f4d1ac</id>
-        <link href="https://github.com/sunecz/Media-Downloader/issues/75"/>
         <updated>2026-08-17T16:26:42.677Z</updated>
     </entry>
     <entry>
