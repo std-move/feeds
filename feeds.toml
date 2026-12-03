@@ -224,9 +224,9 @@ waitUntil = "domcontentloaded"
 [privazer_release_notes]
 title = "Privazer - release notes"
 url = "https://privazer.com/en/changelog.php"
-waitForSelector = "xpath=(//*[contains(@class, 'page-header')]//table//p[@class='text1'][normalize-space()])[position() <= 20]"
-entrySelector = "xpath=(//*[contains(@class, 'page-header')]//table//p[@class='text1'][normalize-space()])[position() <= 20]"
-titleSelector = "strong:nth-of-type(1)"
+waitForSelector = "article:has(h3)"
+entrySelector = "article:has(h3)"
+titleSelector = "h3"
 
 [csfd_adam_curtis_directed_works]
 title = "ČSFD - Adam Curtis - režijní dílo"
