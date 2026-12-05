@@ -4,11 +4,11 @@
 	"favicon": "https://gitflic.ru/project/magnolia1234/bpc_uploads/favicon.ico",
 	"elements": [
 		{
-			"id": "link-10bf81c9a06cdcafa3bf67658e4c6b15",
+			"id": "link-202ee457bdbe7a63974e9402cfc3d2b1",
 			"title": "Release latest",
-			"link": "https://gitflic.ru/project/magnolia1234/bpc_uploads/commit/138a1fcef28d7d24dab96b92852d08a54e84a4a2",
-			"contents": "<div class=\"commit-message\"><a href=\"/project/magnolia1234/bpc_uploads/commit/138a1fcef28d7d24dab96b92852d08a54e84a4a2\" class=\"commit-message__content\" tag=\"a\">Release latest</a></div><div class=\"commit-user\"><div class=\"mr-1\"><img height=\"20px\" width=\"20px\" src=\"/static/image/avatar.jpg\" class=\"rounded-circle\"></div><div class=\"f6 text-gray min-width-0\"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class=\"text-muted ml-1\">16:22:03</small></div></div>",
-			"retrieved": 1796334455185
+			"link": "https://gitflic.ru/project/magnolia1234/bpc_uploads/commit/5198c9f0f5311f178f49f3b80070e4fb8d80a934",
+			"contents": "<div class=\"commit-message\"><a href=\"/project/magnolia1234/bpc_uploads/commit/5198c9f0f5311f178f49f3b80070e4fb8d80a934\" class=\"commit-message__content\" tag=\"a\">Release latest</a></div><div class=\"commit-user\"><div class=\"mr-1\"><img height=\"20px\" width=\"20px\" src=\"/static/image/avatar.jpg\" class=\"rounded-circle\"></div><div class=\"f6 text-gray min-width-0\"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class=\"text-muted ml-1\">09:16:36</small></div></div>",
+			"retrieved": 1796478191711
 		}
 	]
 }
