@@ -2,70 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-05T22:03:40.545Z</updated>
+    <updated>2026-12-06T03:30:31.704Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
-        <title type="html"><![CDATA[a Manhattan library]]></title>
-        <id>link-d2965f33637aaacf7e5a2807ad389c50</id>
-        <link href="https://en.wikipedia.org/wiki/Fort_Washington_Library"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Fort_Washington_Library" title="Fort Washington Library">a Manhattan library</a></b> <i>(pictured)</i> had its own theatrical troupe in the 1930s?]]></content>
+        <title type="html"><![CDATA[Momoka Itō]]></title>
+        <id>link-743a461a47f946efe26bd9611a58f23c</id>
+        <link href="https://en.wikipedia.org/wiki/Momoka_It%C5%8D"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/AKB48" title="AKB48">AKB48</a> member <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Momoka_Itō" title="Momoka Itō">Momoka Itō</a></b> <i>(pictured)</i> is also a <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Rakugo" title="Rakugo">Japanese traditional storytelling</a> apprentice under the stage name Kokoko Harukaze<span typeof="mw:Entity">&nbsp;</span>II?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Clover Moon]]></title>
-        <id>link-133f01720a5220d594979ecf4ece10de</id>
-        <link href="https://en.wikipedia.org/wiki/Clover_Moon"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that Jacqueline Wilson's <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Clover_Moon" title="Clover Moon">Clover Moon</a></b></i> features a short story written by an 11-year-old fan?]]></content>
+        <title type="html"><![CDATA[The Warrior]]></title>
+        <id>link-f75b3d1f602c9a725333920a0cbd815d</id>
+        <link href="https://en.wikipedia.org/wiki/The_Warrior_(opera)"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that  <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/The_Warrior_(opera)" title="The Warrior (opera)">The Warrior</a></b></i> premiered at the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Metropolitan_Opera" title="Metropolitan Opera">Metropolitan Opera</a> after being rejected by CBS Radio because their conductor disliked the music during rehearsals?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bill Boyd]]></title>
-        <id>link-43067a9bf7c2304f71e0724bd978ee92</id>
-        <link href="https://en.wikipedia.org/wiki/Bill_Boyd_(businessman)"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Bill_Boyd_(businessman)" title="Bill Boyd (businessman)">Bill Boyd</a></b> was asked to manage the mob-run <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Stardust_Resort_and_Casino" title="Stardust Resort and Casino">Stardust Resort and Casino</a>?]]></content>
+        <title type="html"><![CDATA[Hilda Hellaby]]></title>
+        <id>link-a453614650dec9d6559ad6ebcf952ddd</id>
+        <link href="https://en.wikipedia.org/wiki/Hilda_Hellaby"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Hilda_Hellaby" title="Hilda Hellaby">Hilda Hellaby</a></b> calmed down communist-inspired rioters in the soup kitchen that she ran for Chinese immigrants to Canada?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Maistaller Lacke]]></title>
-        <id>link-a868e4643e29add57d427d2c4c3e9109</id>
-        <link href="https://en.wikipedia.org/wiki/Maistaller_Lacke"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that ice from <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Maistaller_Lacke" title="Maistaller Lacke">Maistaller Lacke</a></b> was once used to keep beer cold?]]></content>
+        <title type="html"><![CDATA[a 1980 NFL game]]></title>
+        <id>link-6bc06c031774186909abc19e881602ca</id>
+        <link href="https://en.wikipedia.org/wiki/Chester_Marcol_Game"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that Chester Marcol, a <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Green_Bay_Packers" title="Green Bay Packers">Green Bay Packers</a> kicker, scored the winning touchdown in <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Chester_Marcol_Game" title="Chester Marcol Game">a 1980 NFL game</a></b> after recovering his own blocked field goal?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Manousos Oviedo]]></title>
-        <id>link-bc8f73a60c8a8cbb34e5977347e9633f</id>
-        <link href="https://en.wikipedia.org/wiki/Manousos_Oviedo"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that filming <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Manousos_Oviedo" title="Manousos Oviedo">Manousos Oviedo</a></b><span class="nowrap"><span typeof="mw:Entity">'</span>s</span> journey in <i><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Pluribus_(TV_series)" title="Pluribus (TV series)">Pluribus</a></i> required <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/MG_Midget" title="MG Midget">MG Midget</a> replicas to be built on both sides of the Atlantic?]]></content>
+        <title type="html"><![CDATA[Kiza Deen]]></title>
+        <id>link-99bb0318d7710b1f497fa297b158b61c</id>
+        <link href="https://en.wikipedia.org/wiki/Kiza_Deen"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Kiza_Deen" title="Kiza Deen">Kiza Deen</a></b> played a mother, sister, father and brother in the same play?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Seven Whistlers]]></title>
-        <id>link-bd466ef399657f4120add5f2c8bf9a80</id>
-        <link href="https://en.wikipedia.org/wiki/Seven_Whistlers"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that coal miners were known to refuse to work after hearing the <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Seven_Whistlers" title="Seven Whistlers">Seven Whistlers</a></b>?]]></content>
+        <title type="html"><![CDATA[a newly discovered Scottish film]]></title>
+        <id>link-0dde580e565494cc77c016803cabd5da</id>
+        <link href="https://en.wikipedia.org/wiki/Till_the_Bells_Ring"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Till_the_Bells_Ring" title="Till the Bells Ring">a newly discovered Scottish film</a></b> by Graham Moffat might be the first feature-length film with sound?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mange Kimambi]]></title>
-        <id>link-417b80a75bcdea035d796961c60c706a</id>
-        <link href="https://en.wikipedia.org/wiki/Mange_Kimambi"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Mange_Kimambi" title="Mange Kimambi">Mange Kimambi</a></b>, a gossip blogger, became a prominent opposition activist in Tanzania known as the "Sister of the Nation"?]]></content>
+        <title type="html"><![CDATA[Shishiro Botan]]></title>
+        <id>link-1d2369988154f24081f32c5da3ebd556</id>
+        <link href="https://en.wikipedia.org/wiki/Shishiro_Botan"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Shishiro_Botan" title="Shishiro Botan">Shishiro Botan</a></b> set a Guinness World Record with 33,138 <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Cup_Noodles" title="Cup Noodles">Cup Noodles</a> spelling out her name?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Blue]]></title>
-        <id>link-ce041496d4cc678f5610fea2198cf126</id>
-        <link href="https://en.wikipedia.org/wiki/Blue_(Joni_Mitchell_album)"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that Taylor Swift called <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Blue_(Joni_Mitchell_album)" title="Blue (Joni Mitchell album)">Blue</a></b></i> her favorite album of all time?]]></content>
+        <title type="html"><![CDATA[Punisher]]></title>
+        <id>link-8eb9bbbaca9f81e989d771ec79973ac0</id>
+        <link href="https://en.wikipedia.org/wiki/Punisher_(album)"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Phoebe_Bridgers" title="Phoebe Bridgers">Phoebe Bridgers</a> wore skeleton "pajamas" for months during her tour for her album <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Punisher_(album)" title="Punisher (album)">Punisher</a></b></i><span style="padding-left:0.15em;"><span typeof="mw:Entity">?</span></span>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Jono]]></title>
-        <id>link-4c6d82ee99d4707d85f00fc8bf3c5a6a</id>
-        <link href="https://en.wikipedia.org/wiki/Jono_(video_game)"/>
-        <updated>2026-12-05T03:48:02.267Z</updated>
-        <content type="html"><![CDATA[... that only one person in the world can play the video game <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Jono_(video_game)" title="Jono (video game)">Jono</a></b></i> at any given moment?]]></content>
+        <title type="html"><![CDATA[Samuel Solomon]]></title>
+        <id>link-c5b54d732f177dbcdba6cdd9da131992</id>
+        <link href="https://en.wikipedia.org/wiki/Samuel_Solomon"/>
+        <updated>2026-12-06T03:28:34.878Z</updated>
+        <content type="html"><![CDATA[... that, according to one anecdote, <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Marie_Tussaud" title="Marie Tussaud">Marie Tussaud</a> almost suffocated <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Samuel_Solomon" title="Samuel Solomon">Samuel Solomon</a></b> when she forgot to leave breathing holes in a cast of his face?]]></content>
     </entry>
 </feed>
