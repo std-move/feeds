@@ -4,6 +4,13 @@
 	"favicon": "https://www.python.org/static/favicon.ico",
 	"elements": [
 		{
+			"id": "link-f6808bdd7d0913ede1a9394ac79eaa62",
+			"title": "Python 3.15.3 — Dec. 8, 2026",
+			"link": "https://docs.python.org/release/3.15.3/whatsnew/changelog.html",
+			"contents": "<a href=\"/downloads/release/python-3153/\">Python 3.15.3</a> — Dec. 8, 2026 — <a href=\"/downloads/release/python-3153/\"><span aria-hidden=\"true\" class=\"icon-download\"></span> Download</a> — <a href=\"https://docs.python.org/release/3.15.3/whatsnew/changelog.html\">Release notes</a>",
+			"retrieved": 1796756431906
+		},
+		{
 			"id": "link-49a016e18d3799461cc1448d2d7ed6ac",
 			"title": "Python 3.15.2 — Oct. 25, 2026",
 			"link": "https://docs.python.org/release/3.15.2/whatsnew/changelog.html",
@@ -23,6 +30,13 @@
 			"link": "https://docs.python.org/release/3.15.0/whatsnew/changelog.html",
 			"contents": "<a href=\"/downloads/release/python-3150/\">Python 3.15.0</a> — Oct. 9, 2026 — <a href=\"/downloads/release/python-3150/\"><span aria-hidden=\"true\" class=\"icon-download\"></span> Download</a> — <a href=\"https://docs.python.org/release/3.15.0/whatsnew/changelog.html\">Release notes</a>",
 			"retrieved": 1791660926866
+		},
+		{
+			"id": "link-14a195b92c23162765191a26e87ee626",
+			"title": "Python 3.14.11 — Dec. 8, 2026",
+			"link": "https://docs.python.org/release/3.14.11/whatsnew/changelog.html",
+			"contents": "<a href=\"/downloads/release/python-31411/\">Python 3.14.11</a> — Dec. 8, 2026 — <a href=\"/downloads/release/python-31411/\"><span aria-hidden=\"true\" class=\"icon-download\"></span> Download</a> — <a href=\"https://docs.python.org/release/3.14.11/whatsnew/changelog.html\">Release notes</a>",
+			"retrieved": 1796756431906
 		},
 		{
 			"id": "link-24163fd56946653571dc2bf20bc7ffad",
@@ -233,20 +247,6 @@
 			"link": "https://docs.python.org/release/3.13.0/whatsnew/changelog.html#python-3-13-0",
 			"contents": "<a href=\"/downloads/release/python-3130/\">Python 3.13.0</a> — Oct. 7, 2024 — <a href=\"/downloads/release/python-3130/\"><span aria-hidden=\"true\" class=\"icon-download\"></span> Download</a> — <a href=\"https://docs.python.org/release/3.13.0/whatsnew/changelog.html#python-3-13-0\">Release notes</a>",
 			"retrieved": 1770496396888
-		},
-		{
-			"id": "link-effcd3cd78f4076e2e4808766b1bdda5",
-			"title": "Python 3.12.16 — Oct. 25, 2026",
-			"link": "https://docs.python.org/release/3.12.16/whatsnew/changelog.html",
-			"contents": "<a href=\"/downloads/release/python-31216/\">Python 3.12.16</a> — Oct. 25, 2026 — <a href=\"/downloads/release/python-31216/\"><span aria-hidden=\"true\" class=\"icon-download\"></span> Download</a> — <a href=\"https://docs.python.org/release/3.12.16/whatsnew/changelog.html\">Release notes</a>",
-			"retrieved": 1792962799026
-		},
-		{
-			"id": "link-ea29478fc177276ec88c4f75c2cd106e",
-			"title": "Python 3.12.15 — Sept. 30, 2026",
-			"link": "https://docs.python.org/release/3.12.15/whatsnew/changelog.html",
-			"contents": "<a href=\"/downloads/release/python-31215/\">Python 3.12.15</a> — Sept. 30, 2026 — <a href=\"/downloads/release/python-31215/\"><span aria-hidden=\"true\" class=\"icon-download\"></span> Download</a> — <a href=\"https://docs.python.org/release/3.12.15/whatsnew/changelog.html\">Release notes</a>",
-			"retrieved": 1790816731977
 		}
 	]
 }

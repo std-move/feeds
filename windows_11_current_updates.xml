@@ -2,49 +2,49 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information</id>
     <title>Windows 11 - current update revisions</title>
-    <updated>2026-12-08T05:27:53.391Z</updated>
+    <updated>2026-12-08T19:03:57.334Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://learn.microsoft.com/en-us/windows/release-health/favicon.ico</icon>
     <entry>
-        <title type="html"><![CDATA[2026-11-19 — 26H2 — General Availability Channel — 26300.10075 — 2026-11 D]]></title>
-        <id>title-6e498edf6a213f0aa50ca145aff91b5b</id>
+        <title type="html"><![CDATA[2026-12-08 — 26H2 — General Availability Channel — 26300.10248 — 2026-12 B]]></title>
+        <id>title-34255c3ee8d785745aaa72ce9f851a60</id>
         <link href="https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information?link_extraction_failed=true"/>
-        <updated>2026-11-19T22:25:17.757Z</updated>
-        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5132057" target="_blank" data-linktype="external">2026-11 D</a> — 2026-11-19 — 26300.10075]]></content>
+        <updated>2026-12-08T19:00:31.906Z</updated>
+        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5135566" target="_blank" data-linktype="external">2026-12 B</a> — 2026-12-08 — 26300.10248]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[2026-11-19 — 26H1 — General Availability Channel — 28000.3620 — 2026-11 D]]></title>
-        <id>title-62bb21dea5781d478046e0c339d9d7e7</id>
+        <title type="html"><![CDATA[2026-12-08 — 26H1 — General Availability Channel — 28000.3779 — 2026-12 B]]></title>
+        <id>title-ddcee23c8676bdf32259cdc2dadc269a</id>
         <link href="https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information?link_extraction_failed=true"/>
-        <updated>2026-11-19T22:25:17.757Z</updated>
-        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5132265" target="_blank" data-linktype="external">2026-11 D</a> — 2026-11-19 — 28000.3620]]></content>
+        <updated>2026-12-08T19:00:31.906Z</updated>
+        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5135564" target="_blank" data-linktype="external">2026-12 B</a> — 2026-12-08 — 28000.3779]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[2026-11-19 — 25H2 — General Availability Channel — 26200.10075 — 2026-11 D]]></title>
-        <id>title-b1e6aa44b9ed753418d2ef55d8fa1000</id>
+        <title type="html"><![CDATA[2026-12-08 — 25H2 — General Availability Channel — 26200.10248 — 2026-12 B]]></title>
+        <id>title-ed5c81b9366226b30fd4e3580a9d797f</id>
         <link href="https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information?link_extraction_failed=true"/>
-        <updated>2026-11-19T22:25:17.757Z</updated>
-        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5132057" target="_blank" data-linktype="external">2026-11 D</a> — 2026-11-19 — 26200.10075]]></content>
+        <updated>2026-12-08T19:00:31.906Z</updated>
+        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5135566" target="_blank" data-linktype="external">2026-12 B</a> — 2026-12-08 — 26200.10248]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[2026-11-10 — 24H2 — General Availability Channel — 26100.9974 — 2026-11 B]]></title>
-        <id>title-2b9e7b0682c1f41ae512d8ea8fc38d6c</id>
+        <title type="html"><![CDATA[2026-12-08 — 24H2 — General Availability Channel — 26100.10248 — 2026-12 B]]></title>
+        <id>title-5198168a256775d33bc1dd84d9f81c59</id>
         <link href="https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information?link_extraction_failed=true"/>
-        <updated>2026-11-11T02:13:48.447Z</updated>
-        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5132061" target="_blank" data-linktype="external">2026-11 B</a> — 2026-11-10 — 26100.9974]]></content>
+        <updated>2026-12-08T19:00:31.906Z</updated>
+        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5135566" target="_blank" data-linktype="external">2026-12 B</a> — 2026-12-08 — 26100.10248]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[2026-11-13 — 23H2 — General Availability Channel — 22631.7714 — 2026-11 OOB]]></title>
-        <id>title-73fbcf807f7519427f608ae6ec2d9a1a</id>
+        <title type="html"><![CDATA[2026-12-08 — 23H2 — General Availability Channel — 22631.7783 — 2026-12 B]]></title>
+        <id>title-b813de7521cfaec930d47a5268c15adc</id>
         <link href="https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information?link_extraction_failed=true"/>
-        <updated>2026-11-13T23:50:48.270Z</updated>
-        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5136483" target="_blank" data-linktype="external">2026-11 OOB</a> — 2026-11-13 — 22631.7714]]></content>
+        <updated>2026-12-08T19:00:31.906Z</updated>
+        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5134650" target="_blank" data-linktype="external">2026-12 B</a> — 2026-12-08 — 22631.7783]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[2026-11-10 — 24H2 — Long-Term Servicing Channel (LTSC) — 26100.9974 — 2026-11 B]]></title>
-        <id>title-7ad0cabccd70ce073c2129c149246438</id>
+        <title type="html"><![CDATA[2026-12-08 — 24H2 — Long-Term Servicing Channel (LTSC) — 26100.10248 — 2026-12 B]]></title>
+        <id>title-66ce4d82f45b119ba18dbeeffddeaeb1</id>
         <link href="https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information?link_extraction_failed=true"/>
-        <updated>2026-11-11T02:13:48.447Z</updated>
-        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5132061" target="_blank" data-linktype="external">2026-11 B</a> — 2026-11-10 — 26100.9974]]></content>
+        <updated>2026-12-08T19:00:31.906Z</updated>
+        <content type="html"><![CDATA[<a href="https://support.microsoft.com/help/5135566" target="_blank" data-linktype="external">2026-12 B</a> — 2026-12-08 — 26100.10248]]></content>
     </entry>
 </feed>

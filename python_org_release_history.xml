@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.python.org/downloads/</id>
     <title>Python.org release history</title>
-    <updated>2026-12-08T05:27:53.388Z</updated>
+    <updated>2026-12-08T19:03:57.329Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.python.org/static/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Python 3.15.3 — Dec. 8, 2026]]></title>
+        <id>link-f6808bdd7d0913ede1a9394ac79eaa62</id>
+        <link href="https://docs.python.org/release/3.15.3/whatsnew/changelog.html"/>
+        <updated>2026-12-08T19:00:31.906Z</updated>
+        <content type="html"><![CDATA[<a href="/downloads/release/python-3153/">Python 3.15.3</a> — Dec. 8, 2026 — <a href="/downloads/release/python-3153/"><span aria-hidden="true" class="icon-download"></span> Download</a> — <a href="https://docs.python.org/release/3.15.3/whatsnew/changelog.html">Release notes</a>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Python 3.15.2 — Oct. 25, 2026]]></title>
         <id>link-49a016e18d3799461cc1448d2d7ed6ac</id>
@@ -25,6 +32,13 @@
         <link href="https://docs.python.org/release/3.15.0/whatsnew/changelog.html"/>
         <updated>2026-10-10T19:35:26.866Z</updated>
         <content type="html"><![CDATA[<a href="/downloads/release/python-3150/">Python 3.15.0</a> — Oct. 9, 2026 — <a href="/downloads/release/python-3150/"><span aria-hidden="true" class="icon-download"></span> Download</a> — <a href="https://docs.python.org/release/3.15.0/whatsnew/changelog.html">Release notes</a>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Python 3.14.11 — Dec. 8, 2026]]></title>
+        <id>link-14a195b92c23162765191a26e87ee626</id>
+        <link href="https://docs.python.org/release/3.14.11/whatsnew/changelog.html"/>
+        <updated>2026-12-08T19:00:31.906Z</updated>
+        <content type="html"><![CDATA[<a href="/downloads/release/python-31411/">Python 3.14.11</a> — Dec. 8, 2026 — <a href="/downloads/release/python-31411/"><span aria-hidden="true" class="icon-download"></span> Download</a> — <a href="https://docs.python.org/release/3.14.11/whatsnew/changelog.html">Release notes</a>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Python 3.14.10 — Oct. 25, 2026]]></title>
@@ -235,19 +249,5 @@
         <link href="https://docs.python.org/release/3.13.0/whatsnew/changelog.html#python-3-13-0"/>
         <updated>2026-02-07T20:33:16.888Z</updated>
         <content type="html"><![CDATA[<a href="/downloads/release/python-3130/">Python 3.13.0</a> — Oct. 7, 2024 — <a href="/downloads/release/python-3130/"><span aria-hidden="true" class="icon-download"></span> Download</a> — <a href="https://docs.python.org/release/3.13.0/whatsnew/changelog.html#python-3-13-0">Release notes</a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Python 3.12.16 — Oct. 25, 2026]]></title>
-        <id>link-effcd3cd78f4076e2e4808766b1bdda5</id>
-        <link href="https://docs.python.org/release/3.12.16/whatsnew/changelog.html"/>
-        <updated>2026-10-25T21:13:19.026Z</updated>
-        <content type="html"><![CDATA[<a href="/downloads/release/python-31216/">Python 3.12.16</a> — Oct. 25, 2026 — <a href="/downloads/release/python-31216/"><span aria-hidden="true" class="icon-download"></span> Download</a> — <a href="https://docs.python.org/release/3.12.16/whatsnew/changelog.html">Release notes</a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Python 3.12.15 — Sept. 30, 2026]]></title>
-        <id>link-ea29478fc177276ec88c4f75c2cd106e</id>
-        <link href="https://docs.python.org/release/3.12.15/whatsnew/changelog.html"/>
-        <updated>2026-10-01T01:05:31.977Z</updated>
-        <content type="html"><![CDATA[<a href="/downloads/release/python-31215/">Python 3.12.15</a> — Sept. 30, 2026 — <a href="/downloads/release/python-31215/"><span aria-hidden="true" class="icon-download"></span> Download</a> — <a href="https://docs.python.org/release/3.12.15/whatsnew/changelog.html">Release notes</a>]]></content>
     </entry>
 </feed>
