@@ -2,14 +2,6 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit?branch=master</id>
     <title>gitflic magnolia1234 bypass-paywalls-firefox-clean</title>
-    <updated>2026-12-09T05:03:27.849Z</updated>
+    <updated>2026-12-09T21:42:34.382Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
-    <icon>https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/favicon.ico</icon>
-    <entry>
-        <title type="html"><![CDATA[Release latest]]></title>
-        <id>link-6b21d59e58a93475399a658a8198f8af</id>
-        <link href="https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit/ea6d9a90b182709b02d73e7f793e945efed6874c"/>
-        <updated>2026-12-08T19:00:31.906Z</updated>
-        <content type="html"><![CDATA[<div class="commit-message"><a href="/project/magnolia1234/bypass-paywalls-firefox-clean/commit/ea6d9a90b182709b02d73e7f793e945efed6874c" class="commit-message__content" tag="a" data-testid="commit-list-message">Release latest</a></div><div class="commit-user"><div class="mr-1"><img height="20px" width="20px" src="/static/image/avatar.jpg" class="rounded-circle"></div><div class="f6 text-gray min-width-0"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class="text-muted ml-1">07:51:17</small></div></div>]]></content>
-    </entry>
 </feed>
