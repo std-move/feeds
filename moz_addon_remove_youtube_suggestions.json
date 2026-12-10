@@ -4,6 +4,12 @@
 	"favicon": "https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico",
 	"elements": [
 		{
+			"id": "title-285e5be8c6ce6310bd7d8161925c3324",
+			"title": "Version 4.7.4",
+			"contents": "Released Dec 10, 2026 - 370.24 KB — Fixed the Shorts redirect: Shorts now reliably open in the regular video player, including when you open one before your settings have finished loading, and the redirect no longer gets stuck in a loop.",
+			"retrieved": 1796899517887
+		},
+		{
 			"id": "title-ffd1b87718c6d9b6d0c6bc7f281c1880",
 			"title": "Version 4.7.3",
 			"contents": "Released Dec 2, 2026 - 369.87 KB — Added the Rein wordmark next to the logo in the options header.",
@@ -145,12 +151,6 @@
 			"id": "title-d6b50fd0c977214503ee96439189e28e",
 			"title": "Version 4.3.65",
 			"contents": "Released Dec 23, 2025 - 333.41 KB — Fix the left-navbar settings",
-			"retrieved": 1789096642064
-		},
-		{
-			"id": "title-a365c4af96ad82b07e094e56de109528",
-			"title": "Version 4.3.64",
-			"contents": "Released Oct 22, 2025 - 333.8 KB — fix the setting to end-of-video suggestions",
 			"retrieved": 1789096642064
 		}
 	]

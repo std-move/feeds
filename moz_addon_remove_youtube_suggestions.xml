@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/</id>
     <title>RYS — Remove YouTube Suggestions versions</title>
-    <updated>2026-12-09T21:42:34.384Z</updated>
+    <updated>2026-12-10T10:47:32.465Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Version 4.7.4]]></title>
+        <id>title-285e5be8c6ce6310bd7d8161925c3324</id>
+        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
+        <updated>2026-12-10T10:45:17.887Z</updated>
+        <content type="html"><![CDATA[Released Dec 10, 2026 - 370.24 KB — Fixed the Shorts redirect: Shorts now reliably open in the regular video player, including when you open one before your settings have finished loading, and the redirect no longer gets stuck in a loop.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Version 4.7.3]]></title>
         <id>title-ffd1b87718c6d9b6d0c6bc7f281c1880</id>
@@ -173,12 +180,5 @@
         <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
         <updated>2026-09-11T03:17:22.064Z</updated>
         <content type="html"><![CDATA[Released Dec 23, 2025 - 333.41 KB — Fix the left-navbar settings]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Version 4.3.64]]></title>
-        <id>title-a365c4af96ad82b07e094e56de109528</id>
-        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
-        <updated>2026-09-11T03:17:22.064Z</updated>
-        <content type="html"><![CDATA[Released Oct 22, 2025 - 333.8 KB — fix the setting to end-of-video suggestions]]></content>
     </entry>
 </feed>
