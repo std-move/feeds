@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/sunecz/Media-Downloader/issues</id>
     <title>sunecz Media-Downloader issues</title>
-    <updated>2026-12-11T06:10:47.034Z</updated>
+    <updated>2026-12-11T23:58:58.095Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
     <entry>
@@ -57,12 +57,6 @@
         <title type="html"><![CDATA[Sledovanitv.cz - chyba při stahování]]></title>
         <id>link-ab662597b264cb849f7a32d1e446e28b</id>
         <link href="https://github.com/sunecz/Media-Downloader/issues/70"/>
-        <updated>2026-08-17T16:26:42.677Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Oneplay - nefunguje výběr z více služeb]]></title>
-        <id>link-27de62c411600e963e7802517e0d8e5b</id>
-        <link href="https://github.com/sunecz/Media-Downloader/issues/67"/>
         <updated>2026-08-17T16:26:42.677Z</updated>
     </entry>
     <entry>
