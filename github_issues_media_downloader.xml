@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/sunecz/Media-Downloader/issues</id>
     <title>sunecz Media-Downloader issues</title>
-    <updated>2026-12-11T23:58:58.095Z</updated>
+    <updated>2026-12-12T15:06:30.545Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
     <entry>
@@ -66,21 +66,9 @@
         <updated>2026-08-17T16:26:42.677Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[FFmpeg pro Win7 s verzí 00.02.09-dev.26]]></title>
-        <id>link-4887a17840eb7de457adf041207b77c2</id>
-        <link href="https://github.com/sunecz/Media-Downloader/issues/62"/>
-        <updated>2026-08-17T16:26:42.677Z</updated>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Česká televize - DRM chráněné video - problém při dekódování]]></title>
         <id>link-116fd82ffdbd920efe059b98e20bf302</id>
         <link href="https://github.com/sunecz/Media-Downloader/issues/59"/>
-        <updated>2026-10-01T16:54:18.663Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Muxing s mkvmerge]]></title>
-        <id>link-158aa73d782af1ffc4d008af00b00d4a</id>
-        <link href="https://github.com/sunecz/Media-Downloader/issues/58"/>
         <updated>2026-10-01T16:54:18.663Z</updated>
     </entry>
     <entry>
@@ -117,12 +105,6 @@
         <title type="html"><![CDATA[Preserve added links on close]]></title>
         <id>link-2c5368cc0e3bb2b9bc1d0ba5a9621b15</id>
         <link href="https://github.com/sunecz/Media-Downloader/issues/33"/>
-        <updated>2026-10-01T16:54:18.663Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Podpora proxy]]></title>
-        <id>link-558d8414dcd14cfe0b00b4e60bcd8f6d</id>
-        <link href="https://github.com/sunecz/Media-Downloader/issues/32"/>
         <updated>2026-10-01T16:54:18.663Z</updated>
     </entry>
     <entry>

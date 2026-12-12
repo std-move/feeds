@@ -74,23 +74,9 @@
 			"retrieved": 1786984002677
 		},
 		{
-			"id": "link-4887a17840eb7de457adf041207b77c2",
-			"title": "FFmpeg pro Win7 s verzí 00.02.09-dev.26",
-			"link": "https://github.com/sunecz/Media-Downloader/issues/62",
-			"contents": "",
-			"retrieved": 1786984002677
-		},
-		{
 			"id": "link-116fd82ffdbd920efe059b98e20bf302",
 			"title": "Česká televize - DRM chráněné video - problém při dekódování",
 			"link": "https://github.com/sunecz/Media-Downloader/issues/59",
-			"contents": "",
-			"retrieved": 1790873658663
-		},
-		{
-			"id": "link-158aa73d782af1ffc4d008af00b00d4a",
-			"title": "Muxing s mkvmerge",
-			"link": "https://github.com/sunecz/Media-Downloader/issues/58",
 			"contents": "",
 			"retrieved": 1790873658663
 		},
@@ -133,13 +119,6 @@
 			"id": "link-2c5368cc0e3bb2b9bc1d0ba5a9621b15",
 			"title": "Preserve added links on close",
 			"link": "https://github.com/sunecz/Media-Downloader/issues/33",
-			"contents": "",
-			"retrieved": 1790873658663
-		},
-		{
-			"id": "link-558d8414dcd14cfe0b00b4e60bcd8f6d",
-			"title": "Podpora proxy",
-			"link": "https://github.com/sunecz/Media-Downloader/issues/32",
 			"contents": "",
 			"retrieved": 1790873658663
 		},

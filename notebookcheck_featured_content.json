@@ -4,38 +4,52 @@
 	"favicon": "https://www.notebookcheck.net/fileadmin/templates/nbc_v5/images/logo_nbc_small_shaded_interior_white.svg",
 	"elements": [
 		{
+			"id": "link-e24ce70f70f8e0456c6e8fcc6f16ea2d",
+			"title": "Bambu Lab H3C review: The nine-toolhead flagship",
+			"link": "https://www.notebookcheck.net/150-hours-with-the-Bambu-Lab-H3C-Is-it-worth-upgrading-to-the-nine-toolhead-flagship.1475721.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp\" width=\"3000\" height=\"2000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Bambu Lab H3C review: The nine-toolhead flagship</div>",
+			"retrieved": 1797087818271
+		},
+		{
+			"id": "link-8dcc45b7b98fbe94f991ff745f3cf6f3",
+			"title": "Height-adjustable and rainbow light for the home office",
+			"link": "https://www.notebookcheck.net/Height-adjustable-and-rainbow-light-for-the-home-office-Maidesite-Rainbow-review.1475790.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w480-h.webp\" width=\"4096\" height=\"2746\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Height-adjustable and rainbow light for the home office</div>",
+			"retrieved": 1797087818271
+		},
+		{
 			"id": "link-12091a69b05dc7f883913dd19f8f2876",
 			"title": "Best all-rounder? Google Pixel 11 Pro review",
 			"link": "https://www.notebookcheck.net/The-Tensor-is-still-the-stumbling-block-Google-Pixel-11-Pro-review.1473960.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w480-h.webp\" width=\"1960\" height=\"1440\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Best all-rounder? Google Pixel 11 Pro review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w480-h.webp\" width=\"1960\" height=\"1440\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Best all-rounder? Google Pixel 11 Pro review</div>",
 			"retrieved": 1796969272755
 		},
 		{
 			"id": "link-f5072ff12623236e675c42d4ec80279f",
 			"title": "Samsung’s budget phone: Galaxy A18 4G review",
 			"link": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp\" width=\"4919\" height=\"3377\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Samsung’s budget phone: Galaxy A18 4G review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp\" width=\"4919\" height=\"3377\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Samsung’s budget phone: Galaxy A18 4G review</div>",
 			"retrieved": 1796969272755
 		},
 		{
 			"id": "link-567831e7d25e1773983041b47e2517e2",
 			"title": "Revolution: Amazon Alexa Tablet 12 Pro review",
 			"link": "https://www.notebookcheck.net/Amazon-Alexa-Tablet-12-Pro-review-The-top-tablet-now-with-open-Android-a-matte-screen-and-a-stylus.1471653.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp\" width=\"6000\" height=\"4000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Revolution: Amazon Alexa Tablet 12 Pro review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp\" width=\"6000\" height=\"4000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Revolution: Amazon Alexa Tablet 12 Pro review</div>",
 			"retrieved": 1796852352306
 		},
 		{
 			"id": "link-cdad296326b7252784e273b3a47892ef",
 			"title": "Strong new Surface Pro competitor previewed",
 			"link": "https://www.notebookcheck.net/Strong-Surface-Pro-competitor-with-a-matte-OLED-screen-HP-ElitePad-G2i-13-preview.1473022.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w480-h.webp\" width=\"4496\" height=\"3000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Strong new Surface Pro competitor previewed</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w480-h.webp\" width=\"4496\" height=\"3000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Strong new Surface Pro competitor previewed</div>",
 			"retrieved": 1796852352306
 		},
 		{
 			"id": "link-74dc05eb02e7a9a2fd3f920785e76817",
 			"title": "The best smartphones for winter 2026",
 			"link": "https://www.notebookcheck.net/The-best-smartphones-for-winter-2026-18-phones-compared.1470413.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w480-h.webp\" width=\"2292\" height=\"1094\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">The best smartphones for winter 2026</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w480-h.webp\" width=\"2292\" height=\"1094\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">The best smartphones for winter 2026</div>",
 			"retrieved": 1796852352306
 		},
 		{
@@ -47,9 +61,9 @@
 		},
 		{
 			"id": "link-075a73fbcd084758615cc7f2ce44b33b",
-			"title": "MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 (Advertisin g)",
+			"title": "MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 (A‎d)",
 			"link": "https://www.notebookcheck.net/MSI-year-end-laptop-sale-buyer-s-guide-Find-the-perfect-gaming-productivity-or-AI-laptop-to-end-2026.1457428.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp\" width=\"2560\" height=\"1110\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 <span class=\"introa_ad_hd\">(Advertisin g)</span></div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp\" width=\"2560\" height=\"1110\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 <span class=\"introa_ad_hd\">(A‎d)</span></div>",
 			"retrieved": 1796166317615
 		},
 		{
@@ -93,20 +107,6 @@
 			"link": "https://www.notebookcheck.net/A-compact-power-station-with-surprisingly-useful-extras-Nitigo-P1800-hands-on-review.1466955.0.html",
 			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/Nitigo-P1800-Test54-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/Nitigo-P1800-Test54-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/Nitigo-P1800-Test54-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/Nitigo-P1800-Test54-q82-w480-h.webp\" width=\"1500\" height=\"1010\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">A power station with practical extras: Nitigo P1800 review</div>",
 			"retrieved": 1796418606670
-		},
-		{
-			"id": "link-a15c29c9323d089e9933f5608ffe84b2",
-			"title": "Acer Aspire 16 AI review: An affordable 16-inch laptop with a standout 120 Hz OLED display",
-			"link": "https://www.notebookcheck.net/Acer-Aspire-16-AI-laptop-review-An-excellent-120-Hz-OLED-display-and-over-10-hours-of-battery-life-at-a-fair-price.1465260.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Acer/Aspire_16_AI_A16-61M/Aspire_16_AI_24-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Acer/Aspire_16_AI_A16-61M/Aspire_16_AI_24-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Acer/Aspire_16_AI_A16-61M/Aspire_16_AI_24-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Acer/Aspire_16_AI_A16-61M/Aspire_16_AI_24-q82-w480-h.webp\" width=\"3840\" height=\"2578\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Acer Aspire 16 AI review: An affordable 16-inch laptop with a standout 120 Hz OLED display</div>",
-			"retrieved": 1796334455185
-		},
-		{
-			"id": "link-9530b892c665997155f77b9ce037ec68",
-			"title": "Samsung Galaxy Tab S12+ review",
-			"link": "https://www.notebookcheck.net/Top-features-meet-unnecessary-weakness-Samsung-Galaxy-Tab-S12-in-review.1462168.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_Tab_S12_Plus/Test_Samsung_Glaxy_Tab_S12_Plus_Tablet_11-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_Tab_S12_Plus/Test_Samsung_Glaxy_Tab_S12_Plus_Tablet_11-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_Tab_S12_Plus/Test_Samsung_Glaxy_Tab_S12_Plus_Tablet_11-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_Tab_S12_Plus/Test_Samsung_Glaxy_Tab_S12_Plus_Tablet_11-q82-w480-h.webp\" width=\"3564\" height=\"2006\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Samsung Galaxy Tab S12+ review</div>",
-			"retrieved": 1796659805129
 		}
 	]
 }

@@ -1,5 +1,14 @@
 {
 	"title": "gitflic magnolia1234 bpc_uploads",
 	"url": "https://gitflic.ru/project/magnolia1234/bpc_uploads/commit?branch=main",
-	"elements": []
+	"favicon": "https://gitflic.ru/project/magnolia1234/bpc_uploads/favicon.ico",
+	"elements": [
+		{
+			"id": "link-744bd8ab1ffc0144a32ecfaae450ceb1",
+			"title": "Release latest",
+			"link": "https://gitflic.ru/project/magnolia1234/bpc_uploads/commit/ade33ce86d9e3150be1ae960f7f771e32ed6aaa4",
+			"contents": "<div class=\"commit-message\"><a href=\"/project/magnolia1234/bpc_uploads/commit/ade33ce86d9e3150be1ae960f7f771e32ed6aaa4\" class=\"commit-message__content\" tag=\"a\" data-testid=\"commit-list-message\">Release latest</a></div><div class=\"commit-user\"><div class=\"mr-1\"><img height=\"20px\" width=\"20px\" src=\"/static/image/avatar.jpg\" class=\"rounded-circle\"></div><div class=\"f6 text-gray min-width-0\"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class=\"text-muted ml-1\">13:11:43</small></div></div>",
+			"retrieved": 1797087818271
+		}
+	]
 }
