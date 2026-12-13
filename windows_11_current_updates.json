@@ -4,34 +4,34 @@
 	"favicon": "https://learn.microsoft.com/en-us/windows/release-health/favicon.ico",
 	"elements": [
 		{
-			"id": "title-929bdaa521e019dfe00b13e0c641365f",
-			"title": "2026-12-10 — 26H2 — General Availability Channel — 26300.10251 — 2026-12 OOB",
-			"contents": "<a href=\"https://support.microsoft.com/help/5143579\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-10 — 26300.10251",
-			"retrieved": 1796969272755
+			"id": "title-6e9a080af7445e4b0f744406af816d99",
+			"title": "2026-12-11 — 26H2 — General Availability Channel — 26300.10253 — 2026-12 OOB",
+			"contents": "<a href=\"https://support.microsoft.com/help/5143899\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-11 — 26300.10253",
+			"retrieved": 1797143807466
 		},
 		{
-			"id": "title-b6905c45f8bb8fb8cee79a54ce93a0e7",
-			"title": "2026-12-10 — 26H1 — General Availability Channel — 28000.3782 — 2026-12 OOB",
-			"contents": "<a href=\"https://support.microsoft.com/help/5143578\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-10 — 28000.3782",
-			"retrieved": 1796969272755
+			"id": "title-d0e679927f4f7934449e8e045f927650",
+			"title": "2026-12-11 — 26H1 — General Availability Channel — 28000.3784 — 2026-12 OOB",
+			"contents": "<a href=\"https://support.microsoft.com/help/5143901\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-11 — 28000.3784",
+			"retrieved": 1797143807466
 		},
 		{
-			"id": "title-aab85addb45f06f01ea87d66bee58ac6",
-			"title": "2026-12-10 — 25H2 — General Availability Channel — 26200.10251 — 2026-12 OOB",
-			"contents": "<a href=\"https://support.microsoft.com/help/5143579\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-10 — 26200.10251",
-			"retrieved": 1796969272755
+			"id": "title-99c97cfef864765abb42b7df6ccbbb22",
+			"title": "2026-12-11 — 25H2 — General Availability Channel — 26200.10253 — 2026-12 OOB",
+			"contents": "<a href=\"https://support.microsoft.com/help/5143899\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-11 — 26200.10253",
+			"retrieved": 1797143807466
 		},
 		{
-			"id": "title-21527e60c566a027a3d8bb0b1e63de11",
-			"title": "2026-12-10 — 24H2 — General Availability Channel — 26100.10251 — 2026-12 OOB",
-			"contents": "<a href=\"https://support.microsoft.com/help/5143579\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-10 — 26100.10251",
-			"retrieved": 1796969272755
+			"id": "title-ac929cf4a103ff8ca611b2537ecbd828",
+			"title": "2026-12-11 — 24H2 — General Availability Channel — 26100.10253 — 2026-12 OOB",
+			"contents": "<a href=\"https://support.microsoft.com/help/5143899\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-11 — 26100.10253",
+			"retrieved": 1797143807466
 		},
 		{
-			"id": "title-f5b8933cb79683b232478a8a8fa62b42",
-			"title": "2026-12-10 — 24H2 — Long-Term Servicing Channel (LTSC) — 26100.10251 — 2026-12 OOB",
-			"contents": "<a href=\"https://support.microsoft.com/help/5143579\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-10 — 26100.10251",
-			"retrieved": 1796969272755
+			"id": "title-475514b08398e928cc52d15a9f4fc294",
+			"title": "2026-12-11 — 24H2 — Long-Term Servicing Channel (LTSC) — 26100.10253 — 2026-12 OOB",
+			"contents": "<a href=\"https://support.microsoft.com/help/5143899\" target=\"_blank\" data-linktype=\"external\">2026-12 OOB</a> — 2026-12-11 — 26100.10253",
+			"retrieved": 1797143807466
 		}
 	]
 }
