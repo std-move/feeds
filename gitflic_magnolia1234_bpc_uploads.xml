@@ -2,14 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gitflic.ru/project/magnolia1234/bpc_uploads/commit?branch=main</id>
     <title>gitflic magnolia1234 bpc_uploads</title>
-    <updated>2026-12-13T06:39:15.441Z</updated>
+    <updated>2026-12-13T22:17:31.334Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://gitflic.ru/project/magnolia1234/bpc_uploads/favicon.ico</icon>
     <entry>
         <title type="html"><![CDATA[Release latest]]></title>
-        <id>link-084d66f6619bc472499dc116a8861a03</id>
-        <link href="https://gitflic.ru/project/magnolia1234/bpc_uploads/commit/0c227812aae17b7a0dfd04008bb3fcf0d01da41a"/>
-        <updated>2026-12-13T06:36:47.466Z</updated>
-        <content type="html"><![CDATA[<div class="commit-message"><a href="/project/magnolia1234/bpc_uploads/commit/0c227812aae17b7a0dfd04008bb3fcf0d01da41a" class="commit-message__content" tag="a" data-testid="commit-list-message">Release latest</a></div><div class="commit-user"><div class="mr-1"><img height="20px" width="20px" src="/static/image/avatar.jpg" class="rounded-circle"></div><div class="f6 text-gray min-width-0"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class="text-muted ml-1">16:34:44</small></div></div>]]></content>
+        <id>link-db4ee4229bfc1e011192f9215248f3c7</id>
+        <link href="https://gitflic.ru/project/magnolia1234/bpc_uploads/commit/072eca58ccb7e53b2f918d474346c9afe6ed74f7"/>
+        <updated>2026-12-13T22:14:48.129Z</updated>
+        <content type="html"><![CDATA[<div class="commit-message"><a href="/project/magnolia1234/bpc_uploads/commit/072eca58ccb7e53b2f918d474346c9afe6ed74f7" class="commit-message__content" tag="a" data-testid="commit-list-message">Release latest</a></div><div class="commit-user"><div class="mr-1"><img height="20px" width="20px" src="/static/image/avatar.jpg" class="rounded-circle"></div><div class="f6 text-gray min-width-0"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class="text-muted ml-1">17:01:23</small></div></div>]]></content>
     </entry>
 </feed>
