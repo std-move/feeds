@@ -1,14 +1,5 @@
 {
 	"title": "gitflic magnolia1234 bypass-paywalls-firefox-clean",
 	"url": "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit?branch=master",
-	"favicon": "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/favicon.ico",
-	"elements": [
-		{
-			"id": "link-ba04067bf87a610822d7dca69d98ba66",
-			"title": "Release latest",
-			"link": "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit/37846eca83d57a9158f9bd0e2fe3deab91197563",
-			"contents": "<div class=\"commit-message\"><a href=\"/project/magnolia1234/bypass-paywalls-firefox-clean/commit/37846eca83d57a9158f9bd0e2fe3deab91197563\" class=\"commit-message__content\" tag=\"a\" data-testid=\"commit-list-message\">Release latest</a></div><div class=\"commit-user\"><div class=\"mr-1\"><img height=\"20px\" width=\"20px\" src=\"/static/image/avatar.jpg\" class=\"rounded-circle\"></div><div class=\"f6 text-gray min-width-0\"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class=\"text-muted ml-1\">17:03:25</small></div></div>",
-			"retrieved": 1797200088129
-		}
-	]
+	"elements": []
 }
