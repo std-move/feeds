@@ -2,43 +2,64 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.notebookcheck.net/</id>
     <title>Notebookcheck - featured content</title>
-    <updated>2026-12-14T10:16:07.792Z</updated>
+    <updated>2026-12-15T07:58:59.184Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.notebookcheck.net/fileadmin/templates/nbc_v5/images/logo_nbc_small_shaded_interior_white.svg</icon>
+    <entry>
+        <title type="html"><![CDATA[Asus ProArt GR1X Review - RTX Spark & 128 GB RAM]]></title>
+        <id>link-6200be97200e5b75cf0f5620899c616c</id>
+        <link href="https://www.notebookcheck.net/Asus-ProArt-GR1X-Mini-PC-Review-Nvidia-s-RTX-Spark-debut-in-a-desktop.1449871.0.html"/>
+        <updated>2026-12-15T07:55:58.638Z</updated>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w480-h.webp" width="1800" height="1200" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Asus ProArt GR1X Review - RTX Spark &amp; 128 GB RAM</div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hands-on with the first Intel Nova Lake laptop]]></title>
+        <id>link-3403911e46bccf147ff98cc7d7c295fa</id>
+        <link href="https://www.notebookcheck.net/The-first-Intel-Nova-Lake-laptop-HP-EliteBook-X-G3i-hands-on.1478908.0.html"/>
+        <updated>2026-12-15T07:55:58.638Z</updated>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w480-h.webp" width="3797" height="2542" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Hands-on with the first Intel Nova Lake laptop</div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Peak performance at any cost? – RedMagic 12 Pro review]]></title>
+        <id>link-48f0c5395921407274e1b1df10872eda</id>
+        <link href="https://www.notebookcheck.net/185-Hz-8-400-mAh-and-liquid-cooling-RedMagic-12-Pro-review.1474287.0.html"/>
+        <updated>2026-12-15T07:55:58.638Z</updated>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w480-h.webp" width="1920" height="1440" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Peak performance at any cost? – RedMagic 12 Pro review</div>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ChatGPT, Gemini, Claude: What your AI plan gets you now]]></title>
         <id>link-653391e6730e8fd1ff3183fc15799ddb</id>
         <link href="https://www.notebookcheck.net/ChatGPT-Gemini-Claude-What-your-AI-plan-gets-you-now.1475980.0.html"/>
         <updated>2026-12-14T10:12:08.571Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w480-h.webp" width="1600" height="1200" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">ChatGPT, Gemini, Claude: What your AI plan gets you now</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w480-h.webp" width="1600" height="1200" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">ChatGPT, Gemini, Claude: What your AI plan gets you now</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Bambu Lab H3C review: The nine-toolhead flagship]]></title>
         <id>link-e24ce70f70f8e0456c6e8fcc6f16ea2d</id>
         <link href="https://www.notebookcheck.net/150-hours-with-the-Bambu-Lab-H3C-Is-it-worth-upgrading-to-the-nine-toolhead-flagship.1475721.0.html"/>
         <updated>2026-12-12T15:03:38.271Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp" width="3000" height="2000" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Bambu Lab H3C review: The nine-toolhead flagship</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp" width="3000" height="2000" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Bambu Lab H3C review: The nine-toolhead flagship</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Best all-rounder? Google Pixel 11 Pro review]]></title>
         <id>link-12091a69b05dc7f883913dd19f8f2876</id>
         <link href="https://www.notebookcheck.net/The-Tensor-is-still-the-stumbling-block-Google-Pixel-11-Pro-review.1473960.0.html"/>
         <updated>2026-12-11T06:07:52.755Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w480-h.webp" width="1960" height="1440" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Best all-rounder? Google Pixel 11 Pro review</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Google/Pixel_11_Pro/aPic_Google_Pixel_11_Pro-4081-q82-w480-h.webp" width="1960" height="1440" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Best all-rounder? Google Pixel 11 Pro review</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Samsung’s budget phone: Galaxy A18 4G review]]></title>
         <id>link-f5072ff12623236e675c42d4ec80279f</id>
         <link href="https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html"/>
         <updated>2026-12-11T06:07:52.755Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp" width="4919" height="3377" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Samsung’s budget phone: Galaxy A18 4G review</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp" width="4919" height="3377" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Samsung’s budget phone: Galaxy A18 4G review</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Revolution: Amazon Alexa Tablet 12 Pro review]]></title>
         <id>link-567831e7d25e1773983041b47e2517e2</id>
         <link href="https://www.notebookcheck.net/Amazon-Alexa-Tablet-12-Pro-review-The-top-tablet-now-with-open-Android-a-matte-screen-and-a-stylus.1471653.0.html"/>
         <updated>2026-12-09T21:39:12.306Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp" width="6000" height="4000" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Revolution: Amazon Alexa Tablet 12 Pro review</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp" width="6000" height="4000" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Revolution: Amazon Alexa Tablet 12 Pro review</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Strong new Surface Pro competitor previewed]]></title>
@@ -62,11 +83,11 @@
         <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/Anker-Eufy-Video-Tuerklingel-S4-Test11-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Anker-Eufy-Video-Tuerklingel-S4-Test11-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Anker-Eufy-Video-Tuerklingel-S4-Test11-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/Anker-Eufy-Video-Tuerklingel-S4-Test11-q82-w480-h.webp" width="1500" height="1151" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">A full view: Anker Eufy Video Doorbell S4 hands-on review</div>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 (A‌dvertising)]]></title>
+        <title type="html"><![CDATA[MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 (A d)]]></title>
         <id>link-075a73fbcd084758615cc7f2ce44b33b</id>
         <link href="https://www.notebookcheck.net/MSI-year-end-laptop-sale-buyer-s-guide-Find-the-perfect-gaming-productivity-or-AI-laptop-to-end-2026.1457428.0.html"/>
         <updated>2026-12-01T23:05:17.615Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp" width="2560" height="1110" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 <span class="introa_ad_hd">(A‌dvertising)</span></div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp" width="2560" height="1110" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 <span class="introa_ad_hd">(A d)</span></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[The best foldable phones according to our tests]]></title>
@@ -88,26 +109,5 @@
         <link href="https://www.notebookcheck.net/3-Insane-Gaming-Laptops-for-Every-Budget.1465631.0.html"/>
         <updated>2026-12-06T13:54:24.436Z</updated>
         <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1053927-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1053927-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1053927-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1053927-q82-w480-h.webp" width="1800" height="1200" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">▶ 3 Insane Gaming Laptops for Every Budget!</div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Best all-rounder: Vivo X500 Pro Max review]]></title>
-        <id>link-e875fc7b7df46009954cb3b29daf340a</id>
-        <link href="https://www.notebookcheck.net/A-top-tier-smartphone-with-a-best-in-class-Zeiss-camera-incredible-battery-life-Vivo-X500-Pro-Max-reviewed.1469094.0.html"/>
-        <updated>2026-12-05T22:00:16.499Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Vivo/X500_Pro_Max/Test_Vivo_X500_Pro_Max_Review_1-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Vivo/X500_Pro_Max/Test_Vivo_X500_Pro_Max_Review_1-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Vivo/X500_Pro_Max/Test_Vivo_X500_Pro_Max_Review_1-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Vivo/X500_Pro_Max/Test_Vivo_X500_Pro_Max_Review_1-q82-w480-h.webp" width="3107" height="1748" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Best all-rounder: Vivo X500 Pro Max review</div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A highly adjustable office chair: Flexispot C7 Morpher review]]></title>
-        <id>link-802499e944511e2fce347b5bfa1be6b5</id>
-        <link href="https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html"/>
-        <updated>2026-12-05T22:00:16.499Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_S26/Flexispot-C7-Morpher-Test-Teaser70-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_S26/Flexispot-C7-Morpher-Test-Teaser70-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_S26/Flexispot-C7-Morpher-Test-Teaser70-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_S26/Flexispot-C7-Morpher-Test-Teaser70-q82-w480-h.webp" width="1500" height="1342" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">A highly adjustable office chair: Flexispot C7 Morpher review</div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Slim and radiant - Huawei MatePad Pro 12 (2026) review]]></title>
-        <id>link-0b4acab2c6df5b8284807ef7ea379628</id>
-        <link href="https://www.notebookcheck.net/Ultra-thin-tablet-with-a-brilliant-OLED-Huawei-MatePad-Pro-12-2026-review.1468363.0.html"/>
-        <updated>2026-12-04T21:10:06.670Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Huawei/MatePad_Pro_12_2026/aPic_Huawei_MatePad_Pro_12_2026-4026-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Huawei/MatePad_Pro_12_2026/aPic_Huawei_MatePad_Pro_12_2026-4026-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Huawei/MatePad_Pro_12_2026/aPic_Huawei_MatePad_Pro_12_2026-4026-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Huawei/MatePad_Pro_12_2026/aPic_Huawei_MatePad_Pro_12_2026-4026-q82-w480-h.webp" width="1920" height="1440" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Slim and radiant - Huawei MatePad Pro 12 (2026) review</div>]]></content>
     </entry>
 </feed>

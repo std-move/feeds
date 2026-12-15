@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.tapology.com/fightcenter?group=major&amp;schedule=upcoming&amp;sport=all</id>
     <title>Tapology - upcoming events</title>
-    <updated>2026-12-14T10:16:07.782Z</updated>
+    <updated>2026-12-15T07:58:59.173Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.tapology.com/favicon.ico</icon>
     <entry>
@@ -14,7 +14,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147743-one-friday-fights-183">ONE Friday Fights 183</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-18 06:30:00 -0500">in 4 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-18 06:30:00 -0500">in 3 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -26,7 +26,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149716-lfa-248-las-vegas">LFA 248</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-18 18:30:00 -0500">in 4 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-18 18:30:00 -0500">in 3 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -38,7 +38,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/143728-one-fight-night-50">ONE Fight Night 50</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-18 21:00:00 -0500">in 4 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-18 21:00:00 -0500">in 3 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -50,7 +50,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147314-pfl-lyon">PFL Lyon</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 11:00:00 -0500">in 5 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 11:00:00 -0500">in 4 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -62,7 +62,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147565-cacace-vs-ball">Cacace vs. Ball</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 10:30:00 -0500">in 5 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 10:30:00 -0500">in 4 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -74,7 +74,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147782-ksw-124">KSW 124</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 12:00:00 -0500">in 5 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 12:00:00 -0500">in 4 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -86,7 +86,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149797-haney-vs-paro">Haney vs. Paro</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 16:00:00 -0500">in 5 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 16:00:00 -0500">in 4 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -98,7 +98,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/148774-pancrase-369">Pancrase 369</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 22:30:00 -0500">in 5 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 22:30:00 -0500">in 4 days</abbr>
 </td>]]></content>
     </entry>
 </feed>
