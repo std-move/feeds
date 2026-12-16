@@ -4,38 +4,59 @@
 	"favicon": "https://www.notebookcheck.net/fileadmin/templates/nbc_v5/images/logo_nbc_small_shaded_interior_white.svg",
 	"elements": [
 		{
+			"id": "link-388e087d1f8c7d40daa76d69d1eb60c5",
+			"title": "I tried Androidbox, an open-source Android emulator",
+			"link": "https://www.notebookcheck.net/Tired-of-ads-in-Bluestacks-Nox-MuMu-and-others-I-tried-Androidbox-an-open-source-Android-emulator.1479513.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp\" width=\"1448\" height=\"1086\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">I tried Androidbox, an open-source Android emulator</div>",
+			"retrieved": 1797393350187
+		},
+		{
+			"id": "link-367e0137447f0c1f4ecc03f3cc591519",
+			"title": "Vzmore Early Christmas Deals (Ad‌verticle)",
+			"link": "https://www.notebookcheck.net/Vzmore-early-Christmas-deals-Save-up-to-27-on-Ryzen-AI-9-and-Core-Ultra-9-Mini-PCs-with-up-to-256-GB-RAM-and-5-TB-storage.1478936.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/Vzmore-christmas-deals13-png-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Vzmore-christmas-deals13-png-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Vzmore-christmas-deals13-png-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/Vzmore-christmas-deals13-png-q82-w480-h.webp\" width=\"1152\" height=\"864\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Vzmore Early Christmas Deals <span class=\"introa_ad_hd\">(Ad‌verticle)</span></div>",
+			"retrieved": 1797393350187
+		},
+		{
+			"id": "link-f707a899905f610f3b99a5d5542edbab",
+			"title": "Worthy Meta Ray-Ban Display rival",
+			"link": "https://www.notebookcheck.net/Rokid-Color-smart-glasses-preview-Solid-Meta-Ray-Ban-Display-rival-with-a-catch.1478859.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w480-h.webp\" width=\"4315\" height=\"3236\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Worthy Meta Ray-Ban Display rival</div>",
+			"retrieved": 1797393350187
+		},
+		{
+			"id": "link-8dcc45b7b98fbe94f991ff745f3cf6f3",
+			"title": "Height-adjustable and rainbow light for the home office",
+			"link": "https://www.notebookcheck.net/Height-adjustable-and-rainbow-light-for-the-home-office-Maidesite-Rainbow-review.1475790.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w480-h.webp\" width=\"4096\" height=\"2746\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Height-adjustable and rainbow light for the home office</div>",
+			"retrieved": 1797393350187
+		},
+		{
 			"id": "link-6200be97200e5b75cf0f5620899c616c",
 			"title": "Asus ProArt GR1X Review - RTX Spark & 128 GB RAM",
 			"link": "https://www.notebookcheck.net/Asus-ProArt-GR1X-Mini-PC-Review-Nvidia-s-RTX-Spark-debut-in-a-desktop.1449871.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w480-h.webp\" width=\"1800\" height=\"1200\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Asus ProArt GR1X Review - RTX Spark &amp; 128 GB RAM</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Asus/ProArt_GR1X/proart_gr1x_10-q82-w480-h.webp\" width=\"1800\" height=\"1200\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Asus ProArt GR1X Review - RTX Spark &amp; 128 GB RAM</div>",
 			"retrieved": 1797321358638
 		},
 		{
 			"id": "link-3403911e46bccf147ff98cc7d7c295fa",
 			"title": "Hands-on with the first Intel Nova Lake laptop",
 			"link": "https://www.notebookcheck.net/The-first-Intel-Nova-Lake-laptop-HP-EliteBook-X-G3i-hands-on.1478908.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w480-h.webp\" width=\"3797\" height=\"2542\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Hands-on with the first Intel Nova Lake laptop</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/HP_EliteBook_X_handson_teaser39-JPG-q82-w480-h.webp\" width=\"3797\" height=\"2542\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Hands-on with the first Intel Nova Lake laptop</div>",
 			"retrieved": 1797321358638
 		},
 		{
 			"id": "link-48f0c5395921407274e1b1df10872eda",
 			"title": "Peak performance at any cost? – RedMagic 12 Pro review",
 			"link": "https://www.notebookcheck.net/185-Hz-8-400-mAh-and-liquid-cooling-RedMagic-12-Pro-review.1474287.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w480-h.webp\" width=\"1920\" height=\"1440\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Peak performance at any cost? – RedMagic 12 Pro review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Nubia/RedMagic_12_Pro/aPic_RedMagic_12_Pro-4085-q82-w480-h.webp\" width=\"1920\" height=\"1440\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Peak performance at any cost? – RedMagic 12 Pro review</div>",
 			"retrieved": 1797321358638
-		},
-		{
-			"id": "link-653391e6730e8fd1ff3183fc15799ddb",
-			"title": "ChatGPT, Gemini, Claude: What your AI plan gets you now",
-			"link": "https://www.notebookcheck.net/ChatGPT-Gemini-Claude-What-your-AI-plan-gets-you-now.1475980.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/ki-abos-dezember-teaser-q82-w480-h.webp\" width=\"1600\" height=\"1200\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">ChatGPT, Gemini, Claude: What your AI plan gets you now</div>",
-			"retrieved": 1797243128571
 		},
 		{
 			"id": "link-e24ce70f70f8e0456c6e8fcc6f16ea2d",
 			"title": "Bambu Lab H3C review: The nine-toolhead flagship",
 			"link": "https://www.notebookcheck.net/150-hours-with-the-Bambu-Lab-H3C-Is-it-worth-upgrading-to-the-nine-toolhead-flagship.1475721.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp\" width=\"3000\" height=\"2000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Bambu Lab H3C review: The nine-toolhead flagship</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabH3C42-q82-w480-h.webp\" width=\"3000\" height=\"2000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Bambu Lab H3C review: The nine-toolhead flagship</div>",
 			"retrieved": 1797087818271
 		},
 		{
@@ -82,31 +103,10 @@
 		},
 		{
 			"id": "link-075a73fbcd084758615cc7f2ce44b33b",
-			"title": "MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 (A d)",
+			"title": "MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 (A‎d)",
 			"link": "https://www.notebookcheck.net/MSI-year-end-laptop-sale-buyer-s-guide-Find-the-perfect-gaming-productivity-or-AI-laptop-to-end-2026.1457428.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp\" width=\"2560\" height=\"1110\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 <span class=\"introa_ad_hd\">(A d)</span></div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/MSI-US-holiday-promo_2560x1110_1201-q82-w480-h.webp\" width=\"2560\" height=\"1110\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">MSI year end laptop sale buyer's guide: Find the perfect gaming, productivity, or AI laptop to end 2026 <span class=\"introa_ad_hd\">(A‎d)</span></div>",
 			"retrieved": 1796166317615
-		},
-		{
-			"id": "link-75a2551a7d2f984e2145ad60d9e35dec",
-			"title": "The best foldable phones according to our tests",
-			"link": "https://www.notebookcheck.net/Ranking-Best-foldables-tested-and-rated.1347925.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/aPic_Bestenliste_Foldables_2026_II-3894-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/aPic_Bestenliste_Foldables_2026_II-3894-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/aPic_Bestenliste_Foldables_2026_II-3894-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/aPic_Bestenliste_Foldables_2026_II-3894-q82-w480-h.webp\" width=\"1920\" height=\"1440\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">The best foldable phones according to our tests</div>",
-			"retrieved": 1797143807466
-		},
-		{
-			"id": "link-e0b2035401ee348ba0faa677a4a4187f",
-			"title": "Apple iMac M6 Review - Disappointing screen",
-			"link": "https://www.notebookcheck.net/Apple-iMac-2026-Review-Efficient-M6-processor-but-outdated-60-Hz-panel.1466618.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Apple/iMac_M6_2026/imac_m6_case_06-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Apple/iMac_M6_2026/imac_m6_case_06-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Apple/iMac_M6_2026/imac_m6_case_06-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Apple/iMac_M6_2026/imac_m6_case_06-JPG-q82-w480-h.webp\" width=\"4032\" height=\"3024\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Apple iMac M6 Review - Disappointing screen</div>",
-			"retrieved": 1796707487818
-		},
-		{
-			"id": "link-8b8b4739cb17e4d5850e0c2a22f4ebc9",
-			"title": "▶ 3 Insane Gaming Laptops for Every Budget!",
-			"link": "https://www.notebookcheck.net/3-Insane-Gaming-Laptops-for-Every-Budget.1465631.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1053927-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1053927-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1053927-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1053927-q82-w480-h.webp\" width=\"1800\" height=\"1200\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">▶ 3 Insane Gaming Laptops for Every Budget!</div>",
-			"retrieved": 1796565264436
 		}
 	]
 }
