@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-16T03:57:59.091Z</updated>
+    <updated>2026-12-16T15:39:56.943Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
@@ -45,7 +45,7 @@
         <id>link-0d7fb0b664abd31ec0d58134dfe626a2</id>
         <link href="https://en.wikipedia.org/wiki/Anastasia_Kingsnorth"/>
         <updated>2026-12-16T03:55:50.187Z</updated>
-        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Anastasia_Kingsnorth" title="Anastasia Kingsnorth">Anastasia Kingsnorth</a></b> was one of the YouTubers that took part in an NHS fundraising scheme during <span class="nowrap">COVID-19</span> lockdowns?]]></content>
+        <content type="html"><![CDATA[... that <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Anastasia_Kingsnorth" title="Anastasia Kingsnorth">Anastasia Kingsnorth</a></b> was one of the YouTubers who took part in an NHS fundraising scheme during <span class="nowrap">COVID-19</span> lockdowns?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Good Morning, Sleeping Lion 2]]></title>
