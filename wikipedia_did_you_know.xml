@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-17T13:45:54.888Z</updated>
+    <updated>2026-12-17T19:19:32.157Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
@@ -24,7 +24,7 @@
         <id>link-7d9f28beb4db5660348a5cd8fa5403fb</id>
         <link href="https://en.wikipedia.org/wiki/Mirei_Sasaki"/>
         <updated>2026-12-17T06:32:18.784Z</updated>
-        <content type="html"><![CDATA[... that future actress <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Mirei_Sasaki" title="Mirei Sasaki">Mirei Sasaki</a></b> appeared in Taiwanese news footage when she was a child fleeing an earthquake in her underwear?]]></content>
+        <content type="html"><![CDATA[... that future actress <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Mirei_Sasaki" title="Mirei Sasaki">Mirei Sasaki</a></b> appeared in Taiwanese news footage when she was a child fleeing an earthquake?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[a character]]></title>
