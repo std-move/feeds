@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.tapology.com/fightcenter?group=major&amp;schedule=upcoming&amp;sport=all</id>
     <title>Tapology - upcoming events</title>
-    <updated>2026-12-16T23:17:26.962Z</updated>
+    <updated>2026-12-17T06:34:41.212Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.tapology.com/favicon.ico</icon>
     <entry>
@@ -26,7 +26,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149716-lfa-248-las-vegas">LFA 248</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-18 18:30:00 -0500">in 2 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-18 18:30:00 -0500">in 1 day</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -38,7 +38,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/143728-one-fight-night-50">ONE Fight Night 50</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-18 21:00:00 -0500">in 2 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-18 21:00:00 -0500">in 1 day</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -78,7 +78,7 @@
 </td>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Haney vs. Paro — 2026-12-19 16:00:00 -0500]]></title>
+        <title type="html"><![CDATA[Haney vs. Paro — 2026-12-19 17:00:00 -0500]]></title>
         <id>link-2631db9eb69239810f28fc8eca702b0b</id>
         <link href="https://www.tapology.com/fightcenter/events/149797-haney-vs-paro"/>
         <updated>2026-12-13T06:36:47.466Z</updated>
@@ -86,7 +86,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149797-haney-vs-paro">Haney vs. Paro</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 16:00:00 -0500">in 2 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 17:00:00 -0500">in 2 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -98,7 +98,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/148774-pancrase-369">Pancrase 369</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 22:30:00 -0500">in 3 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 22:30:00 -0500">in 2 days</abbr>
 </td>]]></content>
     </entry>
 </feed>
