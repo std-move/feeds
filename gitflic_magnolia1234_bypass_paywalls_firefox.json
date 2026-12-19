@@ -4,11 +4,11 @@
 	"favicon": "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/favicon.ico",
 	"elements": [
 		{
-			"id": "link-994ddb28ad8c17b4cdee8fb5357a82f3",
+			"id": "link-847fac8155acc99c1feca9b454ddec6c",
 			"title": "Release latest",
-			"link": "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit/9c4e9714fdc459bcd065c44c1b6264767f3000d5",
-			"contents": "<div class=\"commit-message\"><a href=\"/project/magnolia1234/bypass-paywalls-firefox-clean/commit/9c4e9714fdc459bcd065c44c1b6264767f3000d5\" class=\"commit-message__content\" tag=\"a\" data-testid=\"commit-list-message\">Release latest</a></div><div class=\"commit-user\"><div class=\"mr-1\"><img height=\"20px\" width=\"20px\" src=\"/static/image/avatar.jpg\" class=\"rounded-circle\"></div><div class=\"f6 text-gray min-width-0\"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class=\"text-muted ml-1\">07:42:38</small></div></div>",
-			"retrieved": 1797435443058
+			"link": "https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit/6aa46a71a42712fc924d2af55bae9a3e669bcdd1",
+			"contents": "<div class=\"commit-message\"><a href=\"/project/magnolia1234/bypass-paywalls-firefox-clean/commit/6aa46a71a42712fc924d2af55bae9a3e669bcdd1\" class=\"commit-message__content\" tag=\"a\" data-testid=\"commit-list-message\">Release latest</a></div><div class=\"commit-user\"><div class=\"mr-1\"><img height=\"20px\" width=\"20px\" src=\"/static/image/avatar.jpg\" class=\"rounded-circle\"></div><div class=\"f6 text-gray min-width-0\"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class=\"text-muted ml-1\">08:55:12</small></div></div>",
+			"retrieved": 1797684212464
 		}
 	]
 }

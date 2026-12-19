@@ -2,43 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.notebookcheck.net/</id>
     <title>Notebookcheck - featured content</title>
-    <updated>2026-12-19T05:44:26.838Z</updated>
+    <updated>2026-12-19T12:45:30.125Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.notebookcheck.net/fileadmin/templates/nbc_v5/images/logo_nbc_small_shaded_interior_white.svg</icon>
+    <entry>
+        <title type="html"><![CDATA[This laptop symbolizes the RAM crisis]]></title>
+        <id>link-5516a00b736cc9d55158f59f2138d171</id>
+        <link href="https://www.notebookcheck.net/Another-western-market-laptop-with-a-YMTC-SSD-Lenovo-ThinkBook-14-G10-IWC-review.1478350.0.html"/>
+        <updated>2026-12-19T12:43:32.464Z</updated>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w480-h.webp" width="3845" height="2903" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">This laptop symbolizes the RAM crisis</div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A fresh start: Amazon Alexa Tablet 11 review]]></title>
+        <id>link-751f04868b5a113233b850c8efcfeaeb</id>
+        <link href="https://www.notebookcheck.net/Amazon-Alexa-Tablet-11-review-A-budget-tablet-with-an-excellent-display-puts-rivals-under-pressure.1483024.0.html"/>
+        <updated>2026-12-19T12:43:32.464Z</updated>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w480-h.webp" width="4711" height="3257" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">A fresh start: Amazon Alexa Tablet 11 review</div>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[▶ The cameras behind our laptop reviews!]]></title>
         <id>link-1e70571de6b6c3b0f54b560c140d8e4a</id>
         <link href="https://www.notebookcheck.net/The-ultimate-Tech-YouTube-studio-cameras.1480938.0.html"/>
         <updated>2026-12-16T23:14:54.331Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w480-h.webp" width="1800" height="1200" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">▶ The cameras behind our laptop reviews!</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w480-h.webp" width="1800" height="1200" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">▶ The cameras behind our laptop reviews!</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Massage and more: AutoFull M6 Ultra+ 2.0 gaming chair review]]></title>
         <id>link-1ae7f3c72d83c873b762484da3eb8638</id>
         <link href="https://www.notebookcheck.net/Massage-heating-and-cooling-while-you-play-AutoFull-M6-Ultra-2-0-gaming-chair-hands-on-review.1480930.0.html"/>
         <updated>2026-12-16T23:14:54.331Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w480-h.webp" width="1500" height="1103" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Massage and more: AutoFull M6 Ultra+ 2.0 gaming chair review</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w480-h.webp" width="1500" height="1103" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Massage and more: AutoFull M6 Ultra+ 2.0 gaming chair review</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[I tried Androidbox, an open-source Android emulator]]></title>
         <id>link-388e087d1f8c7d40daa76d69d1eb60c5</id>
         <link href="https://www.notebookcheck.net/Tired-of-ads-in-Bluestacks-Nox-MuMu-and-others-I-tried-Androidbox-an-open-source-Android-emulator.1479513.0.html"/>
         <updated>2026-12-16T03:55:50.187Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp" width="1448" height="1086" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">I tried Androidbox, an open-source Android emulator</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp" width="1448" height="1086" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">I tried Androidbox, an open-source Android emulator</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Worthy Meta Ray-Ban Display rival]]></title>
         <id>link-f707a899905f610f3b99a5d5542edbab</id>
         <link href="https://www.notebookcheck.net/Rokid-Color-smart-glasses-preview-Solid-Meta-Ray-Ban-Display-rival-with-a-catch.1478859.0.html"/>
         <updated>2026-12-16T03:55:50.187Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w480-h.webp" width="4315" height="3236" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Worthy Meta Ray-Ban Display rival</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview-q82-w480-h.webp" width="4315" height="3236" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Worthy Meta Ray-Ban Display rival</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Height-adjustable and rainbow light for the home office]]></title>
         <id>link-8dcc45b7b98fbe94f991ff745f3cf6f3</id>
         <link href="https://www.notebookcheck.net/Height-adjustable-and-rainbow-light-for-the-home-office-Maidesite-Rainbow-review.1475790.0.html"/>
         <updated>2026-12-16T03:55:50.187Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w480-h.webp" width="4096" height="2746" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Height-adjustable and rainbow light for the home office</div>]]></content>
+        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/accessories/Maidesite_Rainbow/Maidesite_Rainbow_desk_teaser2-q82-w480-h.webp" width="4096" height="2746" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Height-adjustable and rainbow light for the home office</div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Asus ProArt GR1X Review - RTX Spark & 128 GB RAM]]></title>
@@ -95,19 +109,5 @@
         <link href="https://www.notebookcheck.net/Strong-Surface-Pro-competitor-with-a-matte-OLED-screen-HP-ElitePad-G2i-13-preview.1473022.0.html"/>
         <updated>2026-12-09T21:39:12.306Z</updated>
         <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w480-h.webp" width="4496" height="3000" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">Strong new Surface Pro competitor previewed</div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The best smartphones for winter 2026]]></title>
-        <id>link-c2eef712aac600680e0bfcb2033a4cae</id>
-        <link href="https://www.notebookcheck.net/The-best-smartphones-for-winter-2026-18-models-to-choose-from.1470413.0.html"/>
-        <updated>2026-12-14T10:12:08.571Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/Awards/edcoice_intro_mobile2-q82-w480-h.webp" width="2292" height="1094" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">The best smartphones for winter 2026</div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A full view: Anker Eufy Video Doorbell S4 hands-on review]]></title>
-        <id>link-396b70c9d0f0e35e949fb2e4c17c045b</id>
-        <link href="https://www.notebookcheck.net/A-full-view-of-your-doorstep-Anker-Eufy-Video-Doorbell-S4-hands-on-review.1471617.0.html"/>
-        <updated>2026-12-08T19:00:31.906Z</updated>
-        <content type="html"><![CDATA[<picture><source srcset="/fileadmin/_processed_/webp/Notebooks/News/_nc5/Anker-Eufy-Video-Tuerklingel-S4-Test11-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Anker-Eufy-Video-Tuerklingel-S4-Test11-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/Anker-Eufy-Video-Tuerklingel-S4-Test11-q82-w1440-h.webp 1440w" sizes="(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw" type="image/webp"><img src="/fileadmin/_processed_/webp/Notebooks/News/_nc5/Anker-Eufy-Video-Tuerklingel-S4-Test11-q82-w480-h.webp" width="1500" height="1151" alt="" loading="lazy" decoding="async"></picture><div class="intro_featured_bar_title">A full view: Anker Eufy Video Doorbell S4 hands-on review</div>]]></content>
     </entry>
 </feed>
