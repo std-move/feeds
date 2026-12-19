@@ -2,45 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.tapology.com/fightcenter?group=major&amp;schedule=upcoming&amp;sport=all</id>
     <title>Tapology - upcoming events</title>
-    <updated>2026-12-19T12:45:30.120Z</updated>
+    <updated>2026-12-19T18:48:42.176Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.tapology.com/favicon.ico</icon>
-    <entry>
-        <title type="html"><![CDATA[PFL Lyon — 2026-12-19 11:00:00 -0500]]></title>
-        <id>link-872a6a59b6deef2aafad8cdc735cd447</id>
-        <link href="https://www.tapology.com/fightcenter/events/147314-pfl-lyon"/>
-        <updated>2026-12-18T13:18:28.421Z</updated>
-        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
-<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147314-pfl-lyon">PFL Lyon</a>
-</td>
-<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 11:00:00 -0500">in 3 hours</abbr>
-</td>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cacace vs. Ball — 2026-12-19 10:30:00 -0500]]></title>
-        <id>link-273b1fbf70582696cd9e76f11a7e6076</id>
-        <link href="https://www.tapology.com/fightcenter/events/147565-cacace-vs-ball"/>
-        <updated>2026-12-18T13:18:28.421Z</updated>
-        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
-<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147565-cacace-vs-ball">Cacace vs. Ball</a>
-</td>
-<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 10:30:00 -0500">in 2 hours</abbr>
-</td>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[KSW 124 — 2026-12-19 12:00:00 -0500]]></title>
-        <id>link-505f0d199da639b40ec8029bb3b78f05</id>
-        <link href="https://www.tapology.com/fightcenter/events/147782-ksw-124"/>
-        <updated>2026-12-18T13:18:28.421Z</updated>
-        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
-<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/147782-ksw-124">KSW 124</a>
-</td>
-<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 12:00:00 -0500">in 4 hours</abbr>
-</td>]]></content>
-    </entry>
     <entry>
         <title type="html"><![CDATA[Haney vs. Paro — 2026-12-19 17:00:00 -0500]]></title>
         <id>link-2631db9eb69239810f28fc8eca702b0b</id>
@@ -50,7 +14,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/149797-haney-vs-paro">Haney vs. Paro</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 17:00:00 -0500">in 9 hours</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 17:00:00 -0500">in 3 hours</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -62,7 +26,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/148774-pancrase-369">Pancrase 369</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-19 22:30:00 -0500">in 14 hours</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-19 22:30:00 -0500">in 8 hours</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -99,6 +63,42 @@
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
 <abbr class="no-underline" data-controller="timeago" title="2026-12-29 11:00:00 -0500">in 1 week</abbr>
+</td>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Super RIZIN.6 — 2026-12-30 22:00:00 -0500]]></title>
+        <id>link-7ba2d7e0519f750b8abecbfb5acfe107</id>
+        <link href="https://www.tapology.com/fightcenter/events/146050-rizin"/>
+        <updated>2026-12-19T18:46:21.918Z</updated>
+        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
+<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/146050-rizin">Super RIZIN.6</a>
+</td>
+<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
+<abbr class="no-underline" data-controller="timeago" title="2026-12-30 22:00:00 -0500">in 1 week</abbr>
+</td>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[U Next Boxing 8 — 2026-12-30 23:00:00 -0500]]></title>
+        <id>link-090efc1dc6408a38043453ee304efdd3</id>
+        <link href="https://www.tapology.com/fightcenter/events/150816-u-next-boxing-8"/>
+        <updated>2026-12-19T18:46:21.918Z</updated>
+        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
+<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/150816-u-next-boxing-8">U Next Boxing 8</a>
+</td>
+<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
+<abbr class="no-underline" data-controller="timeago" title="2026-12-30 23:00:00 -0500">in 1 week</abbr>
+</td>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Prime Video Boxing 17 — 2027-01-10 23:00:00 -0500]]></title>
+        <id>link-6e2cf4d96db9f5687007e5d0bd637687</id>
+        <link href="https://www.tapology.com/fightcenter/events/150438-santiago-vs-iwata"/>
+        <updated>2026-12-19T18:46:21.918Z</updated>
+        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
+<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/150438-santiago-vs-iwata">Prime Video Boxing 17</a>
+</td>
+<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
+<abbr class="no-underline" data-controller="timeago" title="2027-01-10 23:00:00 -0500">in 3 weeks</abbr>
 </td>]]></content>
     </entry>
 </feed>

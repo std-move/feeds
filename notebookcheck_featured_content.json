@@ -4,38 +4,52 @@
 	"favicon": "https://www.notebookcheck.net/fileadmin/templates/nbc_v5/images/logo_nbc_small_shaded_interior_white.svg",
 	"elements": [
 		{
+			"id": "link-ece11b3b688b16fb3bea941bcff2afd0",
+			"title": "Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review",
+			"link": "https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_Book6_Pro_14/galaxy_book6_pro_14_case_04-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_Book6_Pro_14/galaxy_book6_pro_14_case_04-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_Book6_Pro_14/galaxy_book6_pro_14_case_04-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_Book6_Pro_14/galaxy_book6_pro_14_case_04-JPG-q82-w480-h.webp\" width=\"4032\" height=\"3024\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review</div>",
+			"retrieved": 1797705981918
+		},
+		{
+			"id": "link-011afa2b494d72c8e2a89a68076bfa4d",
+			"title": "A scanning revolution? Bambu Lab S1 review",
+			"link": "https://www.notebookcheck.net/Bambu-Lab-S1-hands-on-review-Is-3D-scanning-finally-plug-and-play.1483397.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabS1Geraet10-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabS1Geraet10-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabS1Geraet10-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/BambuLabS1Geraet10-q82-w480-h.webp\" width=\"3000\" height=\"2250\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">A scanning revolution? Bambu Lab S1 review</div>",
+			"retrieved": 1797705981918
+		},
+		{
 			"id": "link-5516a00b736cc9d55158f59f2138d171",
 			"title": "This laptop symbolizes the RAM crisis",
 			"link": "https://www.notebookcheck.net/Another-western-market-laptop-with-a-YMTC-SSD-Lenovo-ThinkBook-14-G10-IWC-review.1478350.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w480-h.webp\" width=\"3845\" height=\"2903\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">This laptop symbolizes the RAM crisis</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w480-h.webp\" width=\"3845\" height=\"2903\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">This laptop symbolizes the RAM crisis</div>",
 			"retrieved": 1797684212464
 		},
 		{
 			"id": "link-751f04868b5a113233b850c8efcfeaeb",
 			"title": "A fresh start: Amazon Alexa Tablet 11 review",
 			"link": "https://www.notebookcheck.net/Amazon-Alexa-Tablet-11-review-A-budget-tablet-with-an-excellent-display-puts-rivals-under-pressure.1483024.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w480-h.webp\" width=\"4711\" height=\"3257\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">A fresh start: Amazon Alexa Tablet 11 review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4-q82-w480-h.webp\" width=\"4711\" height=\"3257\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">A fresh start: Amazon Alexa Tablet 11 review</div>",
 			"retrieved": 1797684212464
 		},
 		{
 			"id": "link-1e70571de6b6c3b0f54b560c140d8e4a",
 			"title": "▶ The cameras behind our laptop reviews!",
 			"link": "https://www.notebookcheck.net/The-ultimate-Tech-YouTube-studio-cameras.1480938.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w480-h.webp\" width=\"1800\" height=\"1200\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">▶ The cameras behind our laptop reviews!</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/_1054291-q82-w480-h.webp\" width=\"1800\" height=\"1200\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">▶ The cameras behind our laptop reviews!</div>",
 			"retrieved": 1797462894331
 		},
 		{
 			"id": "link-1ae7f3c72d83c873b762484da3eb8638",
 			"title": "Massage and more: AutoFull M6 Ultra+ 2.0 gaming chair review",
 			"link": "https://www.notebookcheck.net/Massage-heating-and-cooling-while-you-play-AutoFull-M6-Ultra-2-0-gaming-chair-hands-on-review.1480930.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w480-h.webp\" width=\"1500\" height=\"1103\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Massage and more: AutoFull M6 Ultra+ 2.0 gaming chair review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/AutoFull-M6-Ultra-2.0-Test-Teaser73-q82-w480-h.webp\" width=\"1500\" height=\"1103\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Massage and more: AutoFull M6 Ultra+ 2.0 gaming chair review</div>",
 			"retrieved": 1797462894331
 		},
 		{
 			"id": "link-388e087d1f8c7d40daa76d69d1eb60c5",
 			"title": "I tried Androidbox, an open-source Android emulator",
 			"link": "https://www.notebookcheck.net/Tired-of-ads-in-Bluestacks-Nox-MuMu-and-others-I-tried-Androidbox-an-open-source-Android-emulator.1479513.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp\" width=\"1448\" height=\"1086\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">I tried Androidbox, an open-source Android emulator</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/androidbox-titelbild-final-q82-w480-h.webp\" width=\"1448\" height=\"1086\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">I tried Androidbox, an open-source Android emulator</div>",
 			"retrieved": 1797393350187
 		},
 		{
@@ -93,20 +107,6 @@
 			"link": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
 			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A18/Test_Samsung_Galaxy_A18_9-q82-w480-h.webp\" width=\"4919\" height=\"3377\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Samsung’s budget phone: Galaxy A18 4G review</div>",
 			"retrieved": 1796969272755
-		},
-		{
-			"id": "link-567831e7d25e1773983041b47e2517e2",
-			"title": "Revolution: Amazon Alexa Tablet 12 Pro review",
-			"link": "https://www.notebookcheck.net/Amazon-Alexa-Tablet-12-Pro-review-The-top-tablet-now-with-open-Android-a-matte-screen-and-a-stylus.1471653.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Amazon/Alexa_Tablet_12_Pro/Test_Alexa_Tablet_12_Pro-JPG-q82-w480-h.webp\" width=\"6000\" height=\"4000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Revolution: Amazon Alexa Tablet 12 Pro review</div>",
-			"retrieved": 1796852352306
-		},
-		{
-			"id": "link-cdad296326b7252784e273b3a47892ef",
-			"title": "Strong new Surface Pro competitor previewed",
-			"link": "https://www.notebookcheck.net/Strong-Surface-Pro-competitor-with-a-matte-OLED-screen-HP-ElitePad-G2i-13-preview.1473022.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/DSC_0244-JPG-q82-w480-h.webp\" width=\"4496\" height=\"3000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Strong new Surface Pro competitor previewed</div>",
-			"retrieved": 1796852352306
 		}
 	]
 }
