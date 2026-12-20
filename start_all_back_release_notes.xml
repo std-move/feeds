@@ -2,9 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.startallback.com/</id>
     <title>StartAllBack release notes</title>
-    <updated>2026-12-20T12:52:23.023Z</updated>
+    <updated>2026-12-20T18:50:04.830Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.startallback.com/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Version 3.9.30 20 Dec 2026]]></title>
+        <id>title-014855b7a795bb69dc14f6852c3befdf</id>
+        <link href="https://www.startallback.com/?link_extraction_failed=true"/>
+        <updated>2026-12-20T18:48:05.901Z</updated>
+        <content type="html"><![CDATA[Version 3.9.30 20 Dec 2026
+				<li>Minor improvements and fixes</li>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Version 3.9.29 23 Nov 2026]]></title>
         <id>title-9fbed0779213d903810eee03a1f2a7da</id>
