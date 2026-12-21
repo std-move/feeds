@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-21T16:29:04.467Z</updated>
+    <updated>2026-12-21T23:17:39.965Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
@@ -27,11 +27,11 @@
         <content type="html"><![CDATA[... that a horse named Disney lost a race at the predecessor of the <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Hipódromo_de_Arequipa" title="Hipódromo de Arequipa">Hipódromo de Arequipa</a></b> despite being the only horse running?]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[a black-metal album]]></title>
+        <title type="html"><![CDATA[a black metal album]]></title>
         <id>link-5c15958db1fecc0296afd167672e687a</id>
         <link href="https://en.wikipedia.org/wiki/Fas_%E2%80%93_Ite,_Maledicti,_in_Ignem_Aeternum"/>
         <updated>2026-12-21T06:13:46.423Z</updated>
-        <content type="html"><![CDATA[... that the graphic artist for <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Fas_–_Ite,_Maledicti,_in_Ignem_Aeternum" title="Fas – Ite, Maledicti, in Ignem Aeternum">a black-metal album</a></b> earned two months' rent for tracing works by <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Francisco_Goya" title="Francisco Goya">Francisco Goya</a>?]]></content>
+        <content type="html"><![CDATA[... that the graphic artist for <b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Fas_–_Ite,_Maledicti,_in_Ignem_Aeternum" title="Fas – Ite, Maledicti, in Ignem Aeternum">a black metal album</a></b> said the commission paid his rent for more than two months?]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Marija Buždon-Slomić]]></title>
