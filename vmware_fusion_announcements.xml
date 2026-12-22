@@ -2,6 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcommunityhomeblogs?CommunityKey=0c3a2021-5113-4ad1-af9e-018f5da40bc0</id>
     <title>VMware Fusion announcements</title>
-    <updated>2026-12-22T13:09:17.105Z</updated>
+    <updated>2026-12-22T13:35:17.888Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
+    <icon>https://community.broadcom.com/vmware-cloud-foundation/communities/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Product Update: VMware Fusion 26H2 — 3c69506d-bb08-4c16-9ceb-01a2855067b5]]></title>
+        <id>title-1d015add04d536e70457a8f8676e6e33</id>
+        <link href="https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcommunityhomeblogs?CommunityKey=0c3a2021-5113-4ad1-af9e-018f5da40bc0&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T13:32:51.318Z</updated>
+        <content type="html"><![CDATA[<div class="col-md-12 no-pad">
+                                                <div id="ctl00_MainCopy_ctl07_AnnouncementList_ctl01_BookMark">
+                                                    <a name="announcement0"></a>
+                                                </div>
+                                            </div>]]></content>
+    </entry>
 </feed>

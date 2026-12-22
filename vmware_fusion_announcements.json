@@ -1,5 +1,13 @@
 {
 	"title": "VMware Fusion announcements",
 	"url": "https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcommunityhomeblogs?CommunityKey=0c3a2021-5113-4ad1-af9e-018f5da40bc0",
-	"elements": []
+	"favicon": "https://community.broadcom.com/vmware-cloud-foundation/communities/favicon.ico",
+	"elements": [
+		{
+			"id": "title-1d015add04d536e70457a8f8676e6e33",
+			"title": "Product Update: VMware Fusion 26H2 — 3c69506d-bb08-4c16-9ceb-01a2855067b5",
+			"contents": "<div class=\"col-md-12 no-pad\">\n                                                <div id=\"ctl00_MainCopy_ctl07_AnnouncementList_ctl01_BookMark\">\n                                                    <a name=\"announcement0\"></a>\n                                                </div>\n                                            </div>",
+			"retrieved": 1797946371318
+		}
+	]
 }
