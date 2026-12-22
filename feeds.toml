@@ -286,6 +286,7 @@ entrySelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[contai
 titleSelector = "*"
 contentSelector = []
 waitUntil = "networkidle"
+timeout = 25
 
 [vmware_fusion_release_notes]
 title = "VMware Fusion release notes"
