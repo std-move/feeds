@@ -307,6 +307,14 @@ titleSelector = "a"
 linkSelector = "a"
 contentSelector = []
 
+[vmware_workstation_announcements]
+title = "VMware Workstation announcements"
+url = "https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcommunityhomeblogs?CommunityKey=fb707ac3-9412-4fad-b7af-018f5da56d9f"
+waitForSelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
+entrySelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
+titleSelector = ["h3", "xpathstr=.//input[contains(@id, 'AnnouncementKey')]/@value"]
+contentSelector = "*"
+
 [vmware_workstation_release_notes]
 title = "VMware Workstation release notes"
 # need to update this link when there is a new major version
