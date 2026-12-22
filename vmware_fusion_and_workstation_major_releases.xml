@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc</id>
+    <title>VMware Fusion/WS major releases</title>
+    <updated>2026-12-22T12:37:08.996Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <icon>https://compatibilityguide.broadcom.com/favicon.ico?42a9e768d82d9756</icon>
+    <entry>
+        <title type="html"><![CDATA[WS 17.6]]></title>
+        <id>title-b4a9581d7e38a3f3b962da5d49220c0c</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WS 17.5]]></title>
+        <id>title-f44c3c92ad1964bc9923eb1980f6765e</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WS 17.0]]></title>
+        <id>title-0ae4fd91db899d80632feebfa31d2545</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fusion 13.6]]></title>
+        <id>title-7e90fba4839ace8d484908f02cdfebe4</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fusion 13.5]]></title>
+        <id>title-eb330e24011a257f81144c6b349fb7ec</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fusion 13.0]]></title>
+        <id>title-5fd1fc9ed4824bf46a640e220567aa36</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fusion 26H2]]></title>
+        <id>title-869d0bca90deb9cb8b05d9b99c508799</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WS 26H2]]></title>
+        <id>title-f764485601a7abf53a371e3e52b43193</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fusion 26H1]]></title>
+        <id>title-87fd0ac7d27032aafc771b700ee7ed9e</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fusion 25H2]]></title>
+        <id>title-5fdef87782b43015a4fa32d7cbd08a73</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WS 26H1]]></title>
+        <id>title-5962976ceadf0541939cf7037a9ac463</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WS 25H2]]></title>
+        <id>title-ba64549f05f363defb68c4974a04e415</id>
+        <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
+        <updated>2026-12-22T12:34:29.682Z</updated>
+    </entry>
+</feed>
