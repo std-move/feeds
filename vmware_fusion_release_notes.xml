@@ -1,20 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H1.html</id>
+    <id>https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H2.html</id>
     <title>VMware Fusion release notes</title>
-    <updated>2026-12-22T07:02:57.490Z</updated>
+    <updated>2026-12-22T12:29:22.047Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/favicon.ico</icon>
     <entry>
-        <title type="html"><![CDATA[VMware Fusion 26H1u1 Release Notes]]></title>
-        <id>link-8cf0cd00ecc07b1016eaf887b8fa5bfc</id>
-        <link href="https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H1/release-notes/vmware-fusion-26h1u1-release-notes.html"/>
-        <updated>2026-12-06T13:54:24.436Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[VMware Fusion 26H1 Release Notes]]></title>
-        <id>link-c9b411c89892fc11335e24e481cb9ccc</id>
-        <link href="https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H1/release-notes/vmware-fusion-26h1-release-notes.html"/>
-        <updated>2026-12-06T13:54:24.436Z</updated>
+        <title type="html"><![CDATA[VMware Fusion 26H2 Release Notes]]></title>
+        <id>link-0e4f883cce7a92a17b454260348b0389</id>
+        <link href="https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H2/release-notes/vmware-fusion-26h2-release-notes.html"/>
+        <updated>2026-12-22T12:27:19.546Z</updated>
     </entry>
 </feed>
