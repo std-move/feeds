@@ -285,6 +285,7 @@ waitForSelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[cont
 entrySelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[contains(@class,'multiselect-checkbox-scroll')]//span[contains(@class,'custom-control-label-text') and (contains(., 'Fusion ') or contains(., 'WS ') or contains(., 'Workstation '))]"
 titleSelector = "*"
 contentSelector = []
+waitUntil = "networkidle"
 
 [vmware_fusion_release_notes]
 title = "VMware Fusion release notes"
