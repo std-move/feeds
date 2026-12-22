@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://hn.algolia.com/?dateRange=pastWeek&amp;page=0&amp;prefix=false&amp;query=&amp;sort=byPopularity&amp;type=story</id>
     <title>HN Algolia - top stories (week)</title>
-    <updated>2026-12-22T13:52:44.197Z</updated>
+    <updated>2026-12-22T13:58:26.809Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://hn.algolia.com/favicon.ico</icon>
     <entry>
@@ -45,7 +45,7 @@
         <id>link-2205fb9d8f75e1a3bdc1c29d6fabee1b</id>
         <link href="https://news.ycombinator.com/item?id=50999227"/>
         <updated>2026-12-22T07:00:07.338Z</updated>
-        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50999227"><span>"I can't give you that tokenizer"</span></a><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank" class="Story_link">(https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50999227">2400 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=ubutler"><span>ubutler</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50999227">14 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50999227">676 comments</a></span></div></div></div>]]></content>
+        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50999227"><span>"I can't give you that tokenizer"</span></a><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank" class="Story_link">(https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50999227">2408 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=ubutler"><span>ubutler</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50999227">14 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50999227">678 comments</a></span></div></div></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[MIT + NO CLAUDE License (MITNC-1.0)]]></title>
@@ -136,7 +136,7 @@
         <id>link-1cadbb3449a4af9ee14423fec817066d</id>
         <link href="https://news.ycombinator.com/item?id=50995718"/>
         <updated>2026-12-22T07:00:07.338Z</updated>
-        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50995718"><span>Opus 5.6 and Sonnet 5.6</span></a><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" class="Story_link">(https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50995718">1225 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=_hmj"><span>_hmj</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50995718">18 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50995718">1310 comments</a></span><div class="Story_comment"><span>System card: <a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf" rel="nofollow">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...</a></span></div></div></div></div>]]></content>
+        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50995718"><span>Opus 5.6 and Sonnet 5.6</span></a><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" class="Story_link">(https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50995718">1228 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=_hmj"><span>_hmj</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50995718">18 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50995718">1310 comments</a></span><div class="Story_comment"><span>System card: <a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf" rel="nofollow">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...</a></span></div></div></div></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Wix refunded my com domain transfer, locked my account, and now claims ownership]]></title>
@@ -160,18 +160,18 @@
         <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50936753"><span>Goodbye Electron: Native desktop and web on Rune</span></a><a href="https://opencode.ai/changelog/v2.6.0" target="_blank" class="Story_link">(https://opencode.ai/changelog/v2.6.0)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50936753">1041 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=wondersky"><span>wondersky</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50936753">5 days ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50936753">633 comments</a></span></div></div></div>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Claude won't finish an XSS audit on my own website without “Defense Access”]]></title>
+        <id>link-bef86fc79c4accab267e1547abdd423c</id>
+        <link href="https://news.ycombinator.com/item?id=51002442"/>
+        <updated>2026-12-22T12:43:14.730Z</updated>
+        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=51002442"><span>Claude won't finish an XSS audit on my own website without “Defense Access”</span></a><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" target="_blank" class="Story_link">(https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=51002442">1037 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=hoodied"><span>hoodied</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=51002442">8 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=51002442">279 comments</a></span></div></div></div>]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]]]></title>
         <id>link-44c83be1899d9649edae3c32c015dc96</id>
         <link href="https://news.ycombinator.com/item?id=50912948"/>
         <updated>2026-12-16T15:37:23.058Z</updated>
         <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50912948"><span>Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</span></a><a href="https://www.youtube.com/watch?v=1Lka-hNXP74" target="_blank" class="Story_link">(https://www.youtube.com/watch?v=1Lka-hNXP74)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50912948">1033 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=zdw"><span>zdw</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50912948">7 days ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50912948">335 comments</a></span></div></div></div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude won't finish an XSS audit on my own website without “Defense Access”]]></title>
-        <id>link-bef86fc79c4accab267e1547abdd423c</id>
-        <link href="https://news.ycombinator.com/item?id=51002442"/>
-        <updated>2026-12-22T12:43:14.730Z</updated>
-        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=51002442"><span>Claude won't finish an XSS audit on my own website without “Defense Access”</span></a><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" target="_blank" class="Story_link">(https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=51002442">1020 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=hoodied"><span>hoodied</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=51002442">8 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=51002442">274 comments</a></span></div></div></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Don't pay Claude API rates]]></title>
@@ -209,10 +209,10 @@
         <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50926931"><span>Windscribe Is Leaving Canada</span></a><a href="https://windscribe.com/blog/windscribe-is-leaving-canada/" target="_blank" class="Story_link">(https://windscribe.com/blog/windscribe-is-leaving-canada/)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50926931">897 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=sdko"><span>sdko</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50926931">6 days ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50926931">200 comments</a></span></div></div></div>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Hacker News community in your city]]></title>
-        <id>link-68ec99bf876e3479de7d45a8796aea81</id>
-        <link href="https://news.ycombinator.com/item?id=50947153"/>
-        <updated>2026-12-18T19:14:43.904Z</updated>
-        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=50947153"><span>The Hacker News community in your city</span></a><a href="https://meet.hn" target="_blank" class="Story_link">(https://meet.hn)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=50947153">875 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=so-cal-schemer"><span>so-cal-schemer</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50947153">4 days ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=50947153">296 comments</a></span><div class="Story_comment"><span>Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href="https://news.ycombinator.com/item?id=41539125">https://news.ycombinator.com/item?id=41539125</a> - Sept 2024 (372 comments)</span></div></div></div></div>]]></content>
+        <title type="html"><![CDATA[DeepSeek prices may be causing Anthropic to influence government regulations]]></title>
+        <id>link-9d32ba23fbca7a6d64722de053deef1a</id>
+        <link href="https://news.ycombinator.com/item?id=51000839"/>
+        <updated>2026-12-22T13:56:03.704Z</updated>
+        <content type="html"><![CDATA[<div class="Story_container"><div class="Story_data"><div class="Story_title"><a href="https://news.ycombinator.com/item?id=51000839"><span>DeepSeek prices may be causing Anthropic to influence government regulations</span></a><a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank" class="Story_link">(https://mutable.cc/blog/deepseek-is-crushing-anthropic/)</a></div><div class="Story_meta"><span><a href="https://news.ycombinator.com/item?id=51000839">876 points</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/user?id=0xbadcafebee"><span>0xbadcafebee</span></a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=51000839">12 hours ago</a></span><span class="Story_separator">|</span><span><a href="https://news.ycombinator.com/item?id=51000839">440 comments</a></span></div></div></div>]]></content>
     </entry>
 </feed>
