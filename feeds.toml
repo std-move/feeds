@@ -295,7 +295,7 @@ url = "https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcom
 waitForSelector = ".HLAnnouncements ul li"
 entrySelector = ".HLAnnouncements ul li"
 titleSelector = ["h3", "xpathstr=.//input[contains(@id, 'AnnouncementKey'])/@value"]
-contentSelector = *
+contentSelector = "*"
 
 [vmware_fusion_release_notes]
 title = "VMware Fusion release notes"
