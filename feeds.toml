@@ -296,6 +296,7 @@ waitForSelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 entrySelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 titleSelector = ["h3", "xpathstr=.//input[contains(@id, 'AnnouncementKey')]/@value"]
 contentSelector = "*"
+waitUntil = "domcontentloaded"
 
 [vmware_fusion_release_notes]
 title = "VMware Fusion release notes"
@@ -314,6 +315,8 @@ waitForSelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 entrySelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 titleSelector = ["h3", "xpathstr=.//input[contains(@id, 'AnnouncementKey')]/@value"]
 contentSelector = "*"
+waitUntil = "domcontentloaded"
+
 
 [vmware_workstation_release_notes]
 title = "VMware Workstation release notes"
