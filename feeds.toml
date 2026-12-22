@@ -278,15 +278,24 @@ entrySelector = "#tab-panel-generated-1 > p"
 titleSelector = "*"
 contentSelector = "xpath=./following::ul"
 
-[vmware_fusion_and_workstation_major_releases]
-title = "VMware Fusion/WS major releases"
-url = "https://compatibilityguide.broadcom.com/search?program=software&persona=live&column=osVendors&order=asc"
-waitForSelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[contains(@class,'multiselect-checkbox-scroll')]"
-entrySelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[contains(@class,'multiselect-checkbox-scroll')]//span[contains(@class,'custom-control-label-text') and (contains(., 'Fusion ') or contains(., 'WS ') or contains(., 'Workstation '))]"
-titleSelector = "*"
-contentSelector = []
-waitUntil = "networkidle"
-timeout = 25
+# affected by Cloudflare non-sense...
+# [vmware_fusion_and_workstation_major_releases]
+# title = "VMware Fusion/WS major releases"
+# url = "https://compatibilityguide.broadcom.com/search?program=software&persona=live&column=osVendors&order=asc"
+# waitForSelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[contains(@class,'multiselect-checkbox-scroll')]"
+# entrySelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[contains(@class,'multiselect-checkbox-scroll')]//span[contains(@class,'custom-control-label-text') and (contains(., 'Fusion ') or contains(., 'WS ') or contains(., 'Workstation '))]"
+# titleSelector = "*"
+# contentSelector = []
+# waitUntil = "networkidle"
+# timeout = 25
+
+[vmware_fusion_announcements]
+title = "VMware Fusion announcements"
+url = "https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcommunityhomeblogs?CommunityKey=0c3a2021-5113-4ad1-af9e-018f5da40bc0"
+waitForSelector = ".HLAnnouncements ul li"
+entrySelector = ".HLAnnouncements ul li"
+titleSelector = ["h3", "xpathstr=.//input[contains(@id, 'AnnouncementKey'])/@value"]
+contentSelector = *
 
 [vmware_fusion_release_notes]
 title = "VMware Fusion release notes"
