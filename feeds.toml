@@ -295,7 +295,6 @@ url = "https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcom
 waitForSelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 entrySelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 titleSelector = ["h3", "xpathstr=.//input[contains(@id, 'AnnouncementKey')]/@value"]
-contentSelector = "*"
 waitUntil = "domcontentloaded"
 
 [vmware_fusion_release_notes]
@@ -314,7 +313,6 @@ url = "https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcom
 waitForSelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 entrySelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 titleSelector = ["h3", "xpathstr=.//input[contains(@id, 'AnnouncementKey')]/@value"]
-contentSelector = "*"
 waitUntil = "domcontentloaded"
 
 
