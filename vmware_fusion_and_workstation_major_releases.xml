@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc</id>
     <title>VMware Fusion/WS major releases</title>
-    <updated>2026-12-22T12:37:08.996Z</updated>
+    <updated>2026-12-22T12:45:50.848Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://compatibilityguide.broadcom.com/favicon.ico?42a9e768d82d9756</icon>
     <entry>
@@ -42,8 +42,8 @@
         <updated>2026-12-22T12:34:29.682Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fusion 26H2]]></title>
-        <id>title-869d0bca90deb9cb8b05d9b99c508799</id>
+        <title type="html"><![CDATA[WS 25H2]]></title>
+        <id>title-ba64549f05f363defb68c4974a04e415</id>
         <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
         <updated>2026-12-22T12:34:29.682Z</updated>
     </entry>
@@ -54,14 +54,14 @@
         <updated>2026-12-22T12:34:29.682Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fusion 26H1]]></title>
-        <id>title-87fd0ac7d27032aafc771b700ee7ed9e</id>
+        <title type="html"><![CDATA[Fusion 25H2]]></title>
+        <id>title-5fdef87782b43015a4fa32d7cbd08a73</id>
         <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
         <updated>2026-12-22T12:34:29.682Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fusion 25H2]]></title>
-        <id>title-5fdef87782b43015a4fa32d7cbd08a73</id>
+        <title type="html"><![CDATA[Fusion 26H1]]></title>
+        <id>title-87fd0ac7d27032aafc771b700ee7ed9e</id>
         <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
         <updated>2026-12-22T12:34:29.682Z</updated>
     </entry>
@@ -72,8 +72,8 @@
         <updated>2026-12-22T12:34:29.682Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[WS 25H2]]></title>
-        <id>title-ba64549f05f363defb68c4974a04e415</id>
+        <title type="html"><![CDATA[Fusion 26H2]]></title>
+        <id>title-869d0bca90deb9cb8b05d9b99c508799</id>
         <link href="https://compatibilityguide.broadcom.com/search?program=software&amp;persona=live&amp;column=osVendors&amp;order=asc&amp;link_extraction_failed=true"/>
         <updated>2026-12-22T12:34:29.682Z</updated>
     </entry>
