@@ -292,8 +292,8 @@ contentSelector = "xpath=./following::ul"
 [vmware_fusion_announcements]
 title = "VMware Fusion announcements"
 url = "https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcommunityhomeblogs?CommunityKey=0c3a2021-5113-4ad1-af9e-018f5da40bc0"
-waitForSelector = ".HLAnnouncements ul li"
-entrySelector = ".HLAnnouncements ul li"
+waitForSelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
+entrySelector = "xpath=(//*[contains(@class, 'HLAnnouncements')]//ul)[1]/li"
 titleSelector = ["h3", "xpathstr=.//input[contains(@id, 'AnnouncementKey')]/@value"]
 contentSelector = "*"
 
