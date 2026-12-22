@@ -278,14 +278,13 @@ entrySelector = "#tab-panel-generated-1 > p"
 titleSelector = "*"
 contentSelector = "xpath=./following::ul"
 
-# outdated or lagging a lot in practice, just a back up...
-[vmware_fusion_wiki_version_history]
-title = "VMware Fusion version history"
-url = "https://en.wikipedia.org/wiki/VMware_Fusion"
-waitForSelector = "xpath=//table[contains(@class, 'wikitable') and contains(.//th[1]/text(), 'Version')]"
-entrySelector = "xpath=//table[contains(@class, 'wikitable') and contains(.//th[1]/text(), 'Version')]//tr[td][position() > last() - 20]"
-titleSelector = ["td:nth-of-type(1)", "td:nth-of-type(2)"]
-contentSelector = "td:nth-of-type(3)"
+[vmware_fusion_and_workstation_major_releases]
+title = "VMware Fusion/WS major releases"
+url = "https://compatibilityguide.broadcom.com/search?program=software&persona=live&column=osVendors&order=asc"
+waitForSelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[contains(@class,'multiselect-checkbox-scroll')]"
+entrySelector = "xpath=//*[@id='filter-content-productreleaseversion']//*[contains(@class,'multiselect-checkbox-scroll')]//span[contains(@class,'custom-control-label-text') and (contains(., 'Fusion ') or contains(., 'WS ') or contains(., 'Workstation '))]"
+titleSelector = "*"
+contentSelector = []
 
 [vmware_fusion_release_notes]
 title = "VMware Fusion release notes"
@@ -297,15 +296,6 @@ titleSelector = "a"
 linkSelector = "a"
 contentSelector = []
 
-# disabled due to unresolved issues with selecting title after wiki changes (cannot select exact version while excluding 'Unsupported' prefix and '[ref_num]' suffix)
-# [vmware_workstation_wiki_version_history]
-# title = "VMware Workstation version history"
-# url = "https://en.wikipedia.org/wiki/VMware_Workstation"
-# waitForSelector = "xpath=//table[contains(@class, 'wikitable') and contains(.//th[1]/text(), 'Version')]"
-# entrySelector = "xpath=//table[contains(@class, 'wikitable') and contains(.//th[1]/text(), 'Version')]//tr[td][position() > last() - 20]"
-# titleSelector = ["xpathstr=concat(normalize-space(./td[1]/text()), '', normalize-space(./td[1]//*[not(contains(@style, 'display: none')) or contains(@style, 'display:none')]))", "td:nth-of-type(2)"]
-# contentSelector = "td:nth-of-type(3)"
-
 [vmware_workstation_release_notes]
 title = "VMware Workstation release notes"
 # need to update this link when there is a new major version
@@ -315,6 +305,24 @@ entrySelector = "xpath=//div[contains(@class, 'main-left-toc')]//ul[contains(@cl
 titleSelector = "a"
 linkSelector = "a"
 contentSelector = []
+
+# outdated or lagging a lot in practice, just a back up...
+[vmware_fusion_wiki_version_history]
+title = "VMware Fusion version history"
+url = "https://en.wikipedia.org/wiki/VMware_Fusion"
+waitForSelector = "xpath=//table[contains(@class, 'wikitable') and contains(.//th[1]/text(), 'Version')]"
+entrySelector = "xpath=//table[contains(@class, 'wikitable') and contains(.//th[1]/text(), 'Version')]//tr[td][position() > last() - 20]"
+titleSelector = ["td:nth-of-type(1)", "td:nth-of-type(2)"]
+contentSelector = "td:nth-of-type(3)"
+
+# disabled due to unresolved issues with selecting title after wiki changes (cannot select exact version while excluding 'Unsupported' prefix and '[ref_num]' suffix)
+# [vmware_workstation_wiki_version_history]
+# title = "VMware Workstation version history"
+# url = "https://en.wikipedia.org/wiki/VMware_Workstation"
+# waitForSelector = "xpath=//table[contains(@class, 'wikitable') and contains(.//th[1]/text(), 'Version')]"
+# entrySelector = "xpath=//table[contains(@class, 'wikitable') and contains(.//th[1]/text(), 'Version')]//tr[td][position() > last() - 20]"
+# titleSelector = ["xpathstr=concat(normalize-space(./td[1]/text()), '', normalize-space(./td[1]//*[not(contains(@style, 'display: none')) or contains(@style, 'display:none')]))", "td:nth-of-type(2)"]
+# contentSelector = "td:nth-of-type(3)"
 
 [amphetamine_release_notes]
 title = "Amphetamine release notes"
