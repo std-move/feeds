@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.tapology.com/fightcenter?group=major&amp;schedule=upcoming&amp;sport=all</id>
     <title>Tapology - upcoming events</title>
-    <updated>2026-12-23T11:49:39.827Z</updated>
+    <updated>2026-12-23T19:19:20.993Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.tapology.com/favicon.ico</icon>
     <entry>
@@ -14,7 +14,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/150033-paul-vs-doumbe">Paul vs. Doumbe</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-24 07:30:00 -0500">in 1 day</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-24 07:30:00 -0500">in 17 hours</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -38,7 +38,7 @@
 <a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/146639-oktagon-100">OKTAGON 100</a>
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2026-12-29 11:00:00 -0500">in 6 days</abbr>
+<abbr class="no-underline" data-controller="timeago" title="2026-12-29 11:00:00 -0500">in 5 days</abbr>
 </td>]]></content>
     </entry>
     <entry>
@@ -78,6 +78,18 @@
 </td>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[LFA 249 — 2027-01-15 18:00:00 -0500]]></title>
+        <id>link-4200bc1c8ec2d863eb3c9dc1727b1652</id>
+        <link href="https://www.tapology.com/fightcenter/events/152400-lfa-249-gennrich-vs-smith"/>
+        <updated>2026-12-23T19:17:01.480Z</updated>
+        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
+<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/152400-lfa-249-gennrich-vs-smith">LFA 249</a>
+</td>
+<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
+<abbr class="no-underline" data-controller="timeago" title="2027-01-15 18:00:00 -0500">in 3 weeks</abbr>
+</td>]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[ONE Samurai 7 — 2027-01-16 03:30:00 -0500]]></title>
         <id>link-6e793ae8db09ba7bced5c1685bae6f94</id>
         <link href="https://www.tapology.com/fightcenter/events/151527-one-samurai-7-kholmirzaev-vs-wakamatsu"/>
@@ -87,18 +99,6 @@
 </td>
 <td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
 <abbr class="no-underline" data-controller="timeago" title="2027-01-16 03:30:00 -0500">in 3 weeks</abbr>
-</td>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OKTAGON 101 — 2027-01-16 11:00:00 -0500]]></title>
-        <id>link-70eeb47764cf770896e631cdc774c6e9</id>
-        <link href="https://www.tapology.com/fightcenter/events/145889-oktagon"/>
-        <updated>2026-12-20T05:36:01.299Z</updated>
-        <content type="html"><![CDATA[<td class="w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed">
-<a class="text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid" href="/fightcenter/events/145889-oktagon">OKTAGON 101</a>
-</td>
-<td class="w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6">
-<abbr class="no-underline" data-controller="timeago" title="2027-01-16 11:00:00 -0500">in 3 weeks</abbr>
 </td>]]></content>
     </entry>
 </feed>
