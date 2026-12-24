@@ -4,6 +4,12 @@
 	"favicon": "https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico",
 	"elements": [
 		{
+			"id": "title-8e385d9361f52b9e5e417e386be136da",
+			"title": "Version 4.7.5",
+			"contents": "Released Dec 24, 2026 - 372.1 KB — <ul><li>Fixed left-sidebar section hiding and homepage Library/Subscriptions redirects for YouTube's updated sidebar.</li><li>Fixed \"Autofocus search\" when YouTube finishes loading the search bar late.</li><li>Added an inline notice when a signed-in Rein session expires.</li></ul>",
+			"retrieved": 1798103818000
+		},
+		{
 			"id": "title-285e5be8c6ce6310bd7d8161925c3324",
 			"title": "Version 4.7.4",
 			"contents": "Released Dec 10, 2026 - 370.24 KB — Fixed the Shorts redirect: Shorts now reliably open in the regular video player, including when you open one before your settings have finished loading, and the redirect no longer gets stuck in a loop.",
@@ -145,12 +151,6 @@
 			"id": "title-5af56dc2b75488fa5090c7642fbeacfb",
 			"title": "Version 4.3.66",
 			"contents": "Released Jan 25, 2026 - 337.4 KB — updated the UI",
-			"retrieved": 1789096642064
-		},
-		{
-			"id": "title-d6b50fd0c977214503ee96439189e28e",
-			"title": "Version 4.3.65",
-			"contents": "Released Dec 23, 2025 - 333.41 KB — Fix the left-navbar settings",
 			"retrieved": 1789096642064
 		}
 	]

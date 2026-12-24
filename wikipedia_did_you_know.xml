@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://en.wikipedia.org/wiki/Main_Page</id>
     <title>Wikipedia — did you know?</title>
-    <updated>2026-12-24T00:47:50.052Z</updated>
+    <updated>2026-12-24T09:20:36.748Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://en.wikipedia.org/static/favicon/wikipedia.ico</icon>
     <entry>
@@ -38,7 +38,7 @@
         <id>link-038ba38865d2a16946a408e97813422c</id>
         <link href="https://en.wikipedia.org/wiki/Ladius"/>
         <updated>2026-12-24T00:45:23.548Z</updated>
-        <content type="html"><![CDATA[... that the 1987 anime <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Ladius" title="Ladius">Ladius</a></b></i> has been called a combination of <i>Gundam</i> and <i>Indiana Jones</i><span style="padding-left:0.15em;"><span typeof="mw:Entity">?</span></span>]]></content>
+        <content type="html"><![CDATA[... that the 1987 anime <i><b><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Ladius" title="Ladius">Ladius</a></b></i> has been called a combination of <i><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Gundam" title="Gundam">Gundam</a></i> and <i><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Indiana_Jones" title="Indiana Jones">Indiana Jones</a></i><span style="padding-left:0.15em;"><span typeof="mw:Entity">?</span></span>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Julio Palacios]]></title>

@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/</id>
     <title>RYS — Remove YouTube Suggestions versions</title>
-    <updated>2026-12-24T00:47:50.055Z</updated>
+    <updated>2026-12-24T09:20:36.750Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Version 4.7.5]]></title>
+        <id>title-8e385d9361f52b9e5e417e386be136da</id>
+        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
+        <updated>2026-12-24T09:16:58.000Z</updated>
+        <content type="html"><![CDATA[Released Dec 24, 2026 - 372.1 KB — <ul><li>Fixed left-sidebar section hiding and homepage Library/Subscriptions redirects for YouTube's updated sidebar.</li><li>Fixed "Autofocus search" when YouTube finishes loading the search bar late.</li><li>Added an inline notice when a signed-in Rein session expires.</li></ul>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Version 4.7.4]]></title>
         <id>title-285e5be8c6ce6310bd7d8161925c3324</id>
@@ -173,12 +180,5 @@
         <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
         <updated>2026-09-11T03:17:22.064Z</updated>
         <content type="html"><![CDATA[Released Jan 25, 2026 - 337.4 KB — updated the UI]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Version 4.3.65]]></title>
-        <id>title-d6b50fd0c977214503ee96439189e28e</id>
-        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
-        <updated>2026-09-11T03:17:22.064Z</updated>
-        <content type="html"><![CDATA[Released Dec 23, 2025 - 333.41 KB — Fix the left-navbar settings]]></content>
     </entry>
 </feed>
