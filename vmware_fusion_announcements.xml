@@ -2,6 +2,92 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcommunityhomeblogs?CommunityKey=0c3a2021-5113-4ad1-af9e-018f5da40bc0</id>
     <title>VMware Fusion announcements</title>
-    <updated>2026-12-24T17:29:31.954Z</updated>
+    <updated>2026-12-24T23:16:07.330Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
+    <icon>https://community.broadcom.com/vmware-cloud-foundation/communities/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Product Update: VMware Fusion 26H2 — 3c69506d-bb08-4c16-9ceb-01a2855067b5]]></title>
+        <id>title-1d015add04d536e70457a8f8676e6e33</id>
+        <link href="https://community.broadcom.com/vmware-cloud-foundation/communities/vcfcommunityhomeblogs?CommunityKey=0c3a2021-5113-4ad1-af9e-018f5da40bc0&amp;link_extraction_failed=true"/>
+        <updated>2026-12-24T23:13:34.220Z</updated>
+        <content type="html"><![CDATA[<div class="row">
+                                            <div class="col-md-12 no-pad">
+                                                <div id="ctl00_MainCopy_ctl07_AnnouncementList_ctl01_BookMark">
+                                                    <a name="announcement0"></a>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div id="ctl00_MainCopy_ctl07_AnnouncementList_ctl01_DivAnnouncement">
+				
+
+                                            <input type="hidden" name="ctl00$MainCopy$ctl07$AnnouncementList$ctl01$AnnouncementKey" id="ctl00_MainCopy_ctl07_AnnouncementList_ctl01_AnnouncementKey" value="3c69506d-bb08-4c16-9ceb-01a2855067b5">
+                                            <div class="row title-row">
+                                                <div class="col-md-12 no-pad">
+                                                    <div>
+                                                        <h3>
+                                                            Product Update: VMware Fusion 26H2
+                                                            
+                                                        </h3>
+                                                    </div>
+                                                    <div class="ByLine" visible="True">
+
+                                                        <span id="ctl00_MainCopy_ctl07_AnnouncementList_ctl01_PostedBy">
+                                                            By: 
+
+                                                            <a id="ctl00_MainCopy_ctl07_AnnouncementList_ctl01_CreatedByBioBubble" biobubblekey="3d4b818a-1083-4945-b89f-018b2e8cb442" href="https://community.broadcom.com/vmware-cloud-foundation/people/mark-koh" data-hasqtip="0">Mark Koh</a>
+
+                                                            <span style="display: none;">
+                                                                <a id="ctl00_MainCopy_ctl07_AnnouncementList_ctl01_CreatedBy" href="https://community.broadcom.com/vmware-cloud-foundation/people/mark-koh">Mark Koh</a>
+                                                            </span>
+
+                                                        </span>
+
+                                                        
+
+                                                        
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row content-row">
+                                                <div class="col-md-12 no-pad clear-ul-style">
+                                                    <div class="margin-top-small margin-bottom-small">
+                                                        <p><span lang="EN-IN">The VMware Fusion team is&nbsp; pleased to announce the general availability of <strong>VMware Fusion 26H2</strong>. These are the latest releases of our desktop hypervisors.</span></p>
+<h3><strong><span lang="EN-IN">VMware Fusion 26H2</span></strong><span lang="EN-IN"></span></h3>
+<p><span lang="EN-IN">VMware Fusion 26H2 is for Mac users who run virtual machines alongside macOS. It adds timely host compatibility and stability updates.</span></p>
+<ul type="disc">
+<li class="MsoNormal" data-uuid="a8118960-f62b-498a-8673-bf13b316e3a1"><strong><span lang="EN-IN">macOS 27 (Golden Gate) host support:</span></strong><span lang="EN-IN">&nbsp;Fusion 26H2 supports macOS 27 (Golden Gate) as a host operating system, so it runs on Apple's latest OS release.</span></li>
+<li class="MsoNormal" data-uuid="0f13e4ee-a041-436c-94bd-1adf69447cd9"><strong><span lang="EN-IN">New Guest OS Support:</span></strong><span lang="EN-IN"> Fusion 26H2 adds support for new guest operating systems:&nbsp;Windows 11 26H2 and Fedora 45.</span></li>
+<li class="MsoNormal" data-uuid="b79bcf44-f56d-4acc-b878-276f1e31c68a"><strong><span lang="EN-IN">Functional and security bug fixes:</span></strong><span lang="EN-IN">&nbsp;This release includes targeted functional improvements and security fixes that improve performance and stability across your virtual machines.</span></li>
+</ul>
+<p><span lang="EN-IN"><br>For full technical details, see the <a href="https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H2/release-notes/vmware-fusion-26h2-release-notes.html" data-saferedirecturl="https://www.google.com/url?q=https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H2/release-notes/vmware-fusion-26h2-release-notes.html&amp;source=gmail&amp;ust=1797313421386000&amp;usg=AOvVaw0HBjD4a6bfsAqjiT7KYA4R" target="_blank" rel="noopener">VMware Fusion 26H2 Release Notes</a></span></p>
+<h4><span lang="EN-IN"><br>Availability and Resources</span></h4>
+<p><span lang="EN-IN">VMware Fusion 26H2 is <strong>available today</strong> for download through the <a href="https://support.broadcom.com/web/ecx/home" target="_blank" rel="noopener"><span style="text-decoration: none">Broadcom Support Portal</span></a>. We encourage existing users to review the release notes and upgrade to 26H2 for the latest operating system compatibility and security enhancements.</span></p>
+<h4><strong><span lang="EN-IN"><br></span></strong><span lang="EN-IN">Product downloads and release notes</span></h4>
+<ul type="disc">
+<li class="MsoNormal" data-uuid="5268c724-37dc-4497-b6f8-b7b436dc72ce"><span lang="EN-IN"><a href="https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion&amp;freeDownloads=true" data-saferedirecturl="https://www.google.com/url?q=https://support.broadcom.com/group/ecx/productdownloads?subfamily%3DVMware%2520Fusion%26freeDownloads%3Dtrue&amp;source=gmail&amp;ust=1797313421386000&amp;usg=AOvVaw0sK-R9diPp70cVkEt8aM66" target="_blank" rel="noopener">Download VMware Fusion 26H2</a></span></li>
+<li class="MsoNormal" data-uuid="adaefb02-c9a1-4538-a565-a5f2c6b572cc"><span lang="EN-IN"><a href="https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H2/release-notes/vmware-fusion-26h2-release-notes.html" data-saferedirecturl="https://www.google.com/url?q=https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/26H2/release-notes/vmware-fusion-26h2-release-notes.html&amp;source=gmail&amp;ust=1797313421386000&amp;usg=AOvVaw0HBjD4a6bfsAqjiT7KYA4R" target="_blank" rel="noopener">VMware Fusion 26H2 Release Notes</a></span></li>
+</ul>
+<p><span lang="EN-IN"><br>For licensing and configuration questions, visit the&nbsp;<a href="https://www.vmware.com/docs/desktop-hypervisor-faqs" target="_blank" rel="noopener"><span style="text-decoration: none">VMware Desktop Hypervisor FAQs</span></a>.</span></p>
+                                                        
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row HLContainer">
+                                                <div class="col-md-12 no-pad">
+
+                                                    <div id="ctl00_MainCopy_ctl07_AnnouncementList_ctl01_AnnouncementLinkPos">
+                                                        
+                                                    </div>
+                                                    <div style="clear: both;">
+                                                    </div>
+
+                                                    
+                                                    <div class="DropDownGearBorderTop">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        
+			</div>]]></content>
+    </entry>
 </feed>
