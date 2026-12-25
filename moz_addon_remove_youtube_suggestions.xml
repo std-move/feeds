@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/</id>
     <title>RYS — Remove YouTube Suggestions versions</title>
-    <updated>2026-12-24T23:16:07.294Z</updated>
+    <updated>2026-12-25T06:56:58.053Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Version 4.7.6]]></title>
+        <id>title-82f0bd89b945aa2c79b069793ce1e373</id>
+        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
+        <updated>2026-12-25T06:54:59.240Z</updated>
+        <content type="html"><![CDATA[Released Dec 25, 2026 - 354.55 KB — Replaced the bundled Mixpanel SDK with a smaller, lightweight analytics client, reducing extension size and overhead.]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Version 4.7.5]]></title>
         <id>title-8e385d9361f52b9e5e417e386be136da</id>
@@ -173,12 +180,5 @@
         <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
         <updated>2026-09-11T03:17:22.064Z</updated>
         <content type="html"><![CDATA[Released Jan 28, 2026 - 337.89 KB — Add an announcement banner]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Version 4.3.66]]></title>
-        <id>title-5af56dc2b75488fa5090c7642fbeacfb</id>
-        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
-        <updated>2026-09-11T03:17:22.064Z</updated>
-        <content type="html"><![CDATA[Released Jan 25, 2026 - 337.4 KB — updated the UI]]></content>
     </entry>
 </feed>

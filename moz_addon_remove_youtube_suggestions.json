@@ -4,6 +4,12 @@
 	"favicon": "https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico",
 	"elements": [
 		{
+			"id": "title-82f0bd89b945aa2c79b069793ce1e373",
+			"title": "Version 4.7.6",
+			"contents": "Released Dec 25, 2026 - 354.55 KB — Replaced the bundled Mixpanel SDK with a smaller, lightweight analytics client, reducing extension size and overhead.",
+			"retrieved": 1798181699240
+		},
+		{
 			"id": "title-8e385d9361f52b9e5e417e386be136da",
 			"title": "Version 4.7.5",
 			"contents": "Released Dec 24, 2026 - 372.1 KB — <ul><li>Fixed left-sidebar section hiding and homepage Library/Subscriptions redirects for YouTube's updated sidebar.</li><li>Fixed \"Autofocus search\" when YouTube finishes loading the search bar late.</li><li>Added an inline notice when a signed-in Rein session expires.</li></ul>",
@@ -145,12 +151,6 @@
 			"id": "title-1db0606bd5bb2f1d84b1b0a3c5122f9a",
 			"title": "Version 4.3.67",
 			"contents": "Released Jan 28, 2026 - 337.89 KB — Add an announcement banner",
-			"retrieved": 1789096642064
-		},
-		{
-			"id": "title-5af56dc2b75488fa5090c7642fbeacfb",
-			"title": "Version 4.3.66",
-			"contents": "Released Jan 25, 2026 - 337.4 KB — updated the UI",
 			"retrieved": 1789096642064
 		}
 	]
