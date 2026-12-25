@@ -4,13 +4,6 @@
 	"favicon": "https://www.tapology.com/favicon.ico",
 	"elements": [
 		{
-			"id": "link-ffcabff4339e05080f2b5cbf8948b321",
-			"title": "ACA 211 — 2026-12-25 06:00:00 -0500",
-			"link": "https://www.tapology.com/fightcenter/events/149705-aca-211-shlemenko-vs-emeev",
-			"contents": "<td class=\"w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed\">\n<a class=\"text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid\" href=\"/fightcenter/events/149705-aca-211-shlemenko-vs-emeev\">ACA 211</a>\n</td>\n<td class=\"w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6\">\n<abbr class=\"no-underline\" data-controller=\"timeago\" title=\"2026-12-25 06:00:00 -0500\">in 4 hours</abbr>\n</td>",
-			"retrieved": 1797658919499
-		},
-		{
 			"id": "link-09790f3cd9e1f59d6191b063904fc0e4",
 			"title": "OKTAGON 100 — 2026-12-29 11:00:00 -0500",
 			"link": "https://www.tapology.com/fightcenter/events/146639-oktagon-100",
@@ -58,6 +51,13 @@
 			"link": "https://www.tapology.com/fightcenter/events/145889-oktagon",
 			"contents": "<td class=\"w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed\">\n<a class=\"text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid\" href=\"/fightcenter/events/145889-oktagon\">OKTAGON 101</a>\n</td>\n<td class=\"w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6\">\n<abbr class=\"no-underline\" data-controller=\"timeago\" title=\"2027-01-16 11:00:00 -0500\">in 3 weeks</abbr>\n</td>",
 			"retrieved": 1798133170132
+		},
+		{
+			"id": "link-28b2dbd58abaa4b254ac8c63c3658c34",
+			"title": "UFC Fight Night — 2027-01-16 17:00:00 -0500",
+			"link": "https://www.tapology.com/fightcenter/events/149712-ufc-fight-night",
+			"contents": "<td class=\"w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed\">\n<a class=\"text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid\" href=\"/fightcenter/events/149712-ufc-fight-night\">UFC Fight Night</a>\n</td>\n<td class=\"w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6\">\n<abbr class=\"no-underline\" data-controller=\"timeago\" title=\"2027-01-16 17:00:00 -0500\">in 3 weeks</abbr>\n</td>",
+			"retrieved": 1798214254329
 		}
 	]
 }
