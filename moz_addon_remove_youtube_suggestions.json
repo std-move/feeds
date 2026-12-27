@@ -4,6 +4,12 @@
 	"favicon": "https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico",
 	"elements": [
 		{
+			"id": "title-808d12ee8e937b0e37b74b3f02a6bb42",
+			"title": "Version 4.7.8",
+			"contents": "Released Dec 27, 2026 - 355.84 KB — <ul><li>Fixed Shorts, You, and More buttons still appearing in YouTube's redesigned collapsed/compact left sidebar.</li><li>Added \"Hide Members-only content\" (Premium) to hide Members-only videos, shelves, and homepage category chips.</li><li>Added \"Hide comment GIFs and memes\" (Premium) to hide GIF and image attachments in comments.</li><li>Fixed related videos leaking under the player in narrow/single-column watch view when \"Center contents - removes the sidebar\" or Search Engine Mode is enabled, and kept the sidebar reveal button visible there.</li></ul>",
+			"retrieved": 1798379732314
+		},
+		{
 			"id": "title-82f0bd89b945aa2c79b069793ce1e373",
 			"title": "Version 4.7.6",
 			"contents": "Released Dec 25, 2026 - 354.55 KB — Replaced the bundled Mixpanel SDK with a smaller, lightweight analytics client, reducing extension size and overhead.",
@@ -145,12 +151,6 @@
 			"id": "title-f5db3a14885049c49c16785cbcfa88e5",
 			"title": "Version 4.3.68",
 			"contents": "Released Jan 29, 2026 - 340.66 KB — add announcement banner to YouTube homepage and revamp reveal boxes",
-			"retrieved": 1789096642064
-		},
-		{
-			"id": "title-1db0606bd5bb2f1d84b1b0a3c5122f9a",
-			"title": "Version 4.3.67",
-			"contents": "Released Jan 28, 2026 - 337.89 KB — Add an announcement banner",
 			"retrieved": 1789096642064
 		}
 	]

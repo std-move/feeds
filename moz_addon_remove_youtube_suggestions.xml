@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/</id>
     <title>RYS — Remove YouTube Suggestions versions</title>
-    <updated>2026-12-27T06:30:34.097Z</updated>
+    <updated>2026-12-27T13:57:33.253Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Version 4.7.8]]></title>
+        <id>title-808d12ee8e937b0e37b74b3f02a6bb42</id>
+        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
+        <updated>2026-12-27T13:55:32.314Z</updated>
+        <content type="html"><![CDATA[Released Dec 27, 2026 - 355.84 KB — <ul><li>Fixed Shorts, You, and More buttons still appearing in YouTube's redesigned collapsed/compact left sidebar.</li><li>Added "Hide Members-only content" (Premium) to hide Members-only videos, shelves, and homepage category chips.</li><li>Added "Hide comment GIFs and memes" (Premium) to hide GIF and image attachments in comments.</li><li>Fixed related videos leaking under the player in narrow/single-column watch view when "Center contents - removes the sidebar" or Search Engine Mode is enabled, and kept the sidebar reveal button visible there.</li></ul>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Version 4.7.6]]></title>
         <id>title-82f0bd89b945aa2c79b069793ce1e373</id>
@@ -173,12 +180,5 @@
         <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
         <updated>2026-09-11T03:17:22.064Z</updated>
         <content type="html"><![CDATA[Released Jan 29, 2026 - 340.66 KB — add announcement banner to YouTube homepage and revamp reveal boxes]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Version 4.3.67]]></title>
-        <id>title-1db0606bd5bb2f1d84b1b0a3c5122f9a</id>
-        <link href="https://addons.mozilla.org/en-US/firefox/addon/remove-youtube-s-suggestions/versions/?link_extraction_failed=true"/>
-        <updated>2026-09-11T03:17:22.064Z</updated>
-        <content type="html"><![CDATA[Released Jan 28, 2026 - 337.89 KB — Add an announcement banner]]></content>
     </entry>
 </feed>
