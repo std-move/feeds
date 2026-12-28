@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/sunecz/Media-Downloader/issues</id>
     <title>sunecz Media-Downloader issues</title>
-    <updated>2026-12-28T07:22:36.683Z</updated>
+    <updated>2026-12-28T19:26:49.746Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
     <entry>
@@ -12,7 +12,13 @@
         <updated>2026-08-17T16:26:42.677Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[VOYO - chyba pri vyhľadávaní seriálov]]></title>
+        <title type="html"><![CDATA[Nezměnitelné nastavení dočasného adresáře na /tmp znemožňuje stahování filmů s DRM]]></title>
+        <id>link-26c837c754a10f5bdf153544246a3317</id>
+        <link href="https://github.com/sunecz/Media-Downloader/issues/105"/>
+        <updated>2026-12-28T19:24:50.723Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Markíza VOYO - chyba pri vyhľadávaní seriálov]]></title>
         <id>link-49eacb5dfbf3d06113ab864e0c6d9dcd</id>
         <link href="https://github.com/sunecz/Media-Downloader/issues/104"/>
         <updated>2026-12-27T19:06:42.806Z</updated>
