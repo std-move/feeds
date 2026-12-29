@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/sunecz/Media-Downloader/issues</id>
     <title>sunecz Media-Downloader issues</title>
-    <updated>2026-12-29T13:04:31.066Z</updated>
+    <updated>2026-12-29T21:34:52.384Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
     <entry>
@@ -16,18 +16,6 @@
         <id>link-26c837c754a10f5bdf153544246a3317</id>
         <link href="https://github.com/sunecz/Media-Downloader/issues/105"/>
         <updated>2026-12-28T19:24:50.723Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Markíza VOYO - chyba pri vyhľadávaní seriálov]]></title>
-        <id>link-49eacb5dfbf3d06113ab864e0c6d9dcd</id>
-        <link href="https://github.com/sunecz/Media-Downloader/issues/104"/>
-        <updated>2026-12-27T19:06:42.806Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Oneplay: neúplný seznam epizod u sérií s více než 36 epizodami]]></title>
-        <id>link-60244e500072fce04bb364129c86992f</id>
-        <link href="https://github.com/sunecz/Media-Downloader/issues/103"/>
-        <updated>2026-12-20T23:49:21.008Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA["Black" theme a respektovat ho v horní části okna]]></title>
