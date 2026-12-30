@@ -4,6 +4,13 @@
 	"favicon": "https://bell-sw.com/blog/tags/bellsoft-products/favicon.ico",
 	"elements": [
 		{
+			"id": "link-176663624a6e015ac5904a8b02bd7f7a",
+			"title": "BellSoft's 2026 in Review — A Letter from Our CEO",
+			"link": "https://bell-sw.com/blog/bellsoft-s-2026-in-review-a-letter-from-our-ceo/",
+			"contents": "",
+			"retrieved": 1798660370936
+		},
+		{
 			"id": "link-637dea7ba04d5d5282a5c7dad6063256",
 			"title": "Liberica Native Image Kit 23.0.14.1, 23.1.13.1, 25.0.5.1 builds are released",
 			"link": "https://bell-sw.com/blog/liberica-native-image-kit-23-0-14-1-23-1-13-1-25-0-5-1-builds-are-released/",
@@ -161,13 +168,6 @@
 			"id": "link-af9d4d3775b003d8be418b1a14917c8c",
 			"title": "Liberica Native Image Kit 23.0.9, 23.1.8, and 24.2.2 builds are released",
 			"link": "https://bell-sw.com/blog/liberica-native-image-kit-23-0-9-23-1-8-and-24-2-2-builds-are-released/",
-			"contents": "",
-			"retrieved": 1783103815415
-		},
-		{
-			"id": "link-baf46e2ef4c50848cb43aa7d99e06f53",
-			"title": "Liberica JDK 8u462, 11.0.28, 17.0.16, 21.0.8, and 24.0.2 builds are generally available",
-			"link": "https://bell-sw.com/blog/liberica-jdk-8u462-11-0-28-17-0-16-21-0-8-and-24-0-2-builds-are-generally-available/",
 			"contents": "",
 			"retrieved": 1783103815415
 		},

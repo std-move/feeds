@@ -2,9 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bell-sw.com/blog/tags/bellsoft-products/</id>
     <title>BellSoft Java releases</title>
-    <updated>2026-12-30T12:15:35.595Z</updated>
+    <updated>2026-12-30T19:55:05.674Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://bell-sw.com/blog/tags/bellsoft-products/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[BellSoft's 2026 in Review — A Letter from Our CEO]]></title>
+        <id>link-176663624a6e015ac5904a8b02bd7f7a</id>
+        <link href="https://bell-sw.com/blog/bellsoft-s-2026-in-review-a-letter-from-our-ceo/"/>
+        <updated>2026-12-30T19:52:50.936Z</updated>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Liberica Native Image Kit 23.0.14.1, 23.1.13.1, 25.0.5.1 builds are released]]></title>
         <id>link-637dea7ba04d5d5282a5c7dad6063256</id>
@@ -141,12 +147,6 @@
         <title type="html"><![CDATA[Liberica Native Image Kit 23.0.9, 23.1.8, and 24.2.2 builds are released]]></title>
         <id>link-af9d4d3775b003d8be418b1a14917c8c</id>
         <link href="https://bell-sw.com/blog/liberica-native-image-kit-23-0-9-23-1-8-and-24-2-2-builds-are-released/"/>
-        <updated>2026-07-03T18:36:55.415Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Liberica JDK 8u462, 11.0.28, 17.0.16, 21.0.8, and 24.0.2 builds are generally available]]></title>
-        <id>link-baf46e2ef4c50848cb43aa7d99e06f53</id>
-        <link href="https://bell-sw.com/blog/liberica-jdk-8u462-11-0-28-17-0-16-21-0-8-and-24-0-2-builds-are-generally-available/"/>
         <updated>2026-07-03T18:36:55.415Z</updated>
     </entry>
     <entry>
