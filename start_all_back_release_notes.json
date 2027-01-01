@@ -4,6 +4,12 @@
 	"favicon": "https://www.startallback.com/favicon.ico",
 	"elements": [
 		{
+			"id": "title-4585e4e6d5c4239c4fd3207852db0430",
+			"title": "Version 3.9.31 1 Jan 2027",
+			"contents": "Version 3.9.31 1 Jan 2027\n\t\t\t\t<li>Fixed crash with outdated Windows versions</li>",
+			"retrieved": 1798822469911
+		},
+		{
 			"id": "title-014855b7a795bb69dc14f6852c3befdf",
 			"title": "Version 3.9.30 20 Dec 2026",
 			"contents": "Version 3.9.30 20 Dec 2026\n\t\t\t\t<li>Minor improvements and fixes</li>",
