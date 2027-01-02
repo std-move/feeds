@@ -2,14 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit?branch=master</id>
     <title>gitflic magnolia1234 bypass-paywalls-firefox-clean</title>
-    <updated>2027-01-01T16:57:02.618Z</updated>
+    <updated>2027-01-02T00:07:21.459Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/favicon.ico</icon>
     <entry>
         <title type="html"><![CDATA[Release latest]]></title>
-        <id>link-66db9624df6064faf6d9ba7adde3bb67</id>
-        <link href="https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit/44a288d4c77959156db55c6437da49bf2c477679"/>
-        <updated>2026-12-31T09:49:55.467Z</updated>
-        <content type="html"><![CDATA[<div class="commit-message"><a href="/project/magnolia1234/bypass-paywalls-firefox-clean/commit/44a288d4c77959156db55c6437da49bf2c477679" class="commit-message__content" tag="a" data-testid="commit-list-message">Release latest</a></div><div class="commit-user"><div class="mr-1"><img height="20px" width="20px" src="/static/image/avatar.jpg" class="rounded-circle"></div><div class="f6 text-gray min-width-0"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class="text-muted ml-1">09:21:39</small></div></div>]]></content>
+        <id>link-9946b89ba1514c9749a94185a8726793</id>
+        <link href="https://gitflic.ru/project/magnolia1234/bypass-paywalls-firefox-clean/commit/fd63098223ac63fa3cd3542a96959c54ff9e16ba"/>
+        <updated>2027-01-02T00:04:11.691Z</updated>
+        <content type="html"><![CDATA[<div class="commit-message"><a href="/project/magnolia1234/bypass-paywalls-firefox-clean/commit/fd63098223ac63fa3cd3542a96959c54ff9e16ba" class="commit-message__content" tag="a" data-testid="commit-list-message">Release latest</a></div><div class="commit-user"><div class="mr-1"><img height="20px" width="20px" src="/static/image/avatar.jpg" class="rounded-circle"></div><div class="f6 text-gray min-width-0"><b>magnolia1234</b><br> 7676006-magnolia1234@users.noreply.gitlab.com<small class="text-muted ml-1">17:39:43</small></div></div>]]></content>
     </entry>
 </feed>
