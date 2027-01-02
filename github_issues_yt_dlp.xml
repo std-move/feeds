@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/yt-dlp/yt-dlp/issues?q=ceska+OR+prima+OR+nova+OR+ivysilani</id>
     <title>yt-dlp Czech + pinned issues</title>
-    <updated>2027-01-02T07:04:44.035Z</updated>
+    <updated>2027-01-02T15:49:35.414Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
     <entry>
@@ -10,6 +10,12 @@
         <id>link-bd8e9b854c93e08d7296ca67eeb6342a</id>
         <link href="https://github.com/yt-dlp/yt-dlp/issues/views"/>
         <updated>2026-08-17T16:26:42.677Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unable to download from ceskatelevize.cz]]></title>
+        <id>link-a1474424103cea14fe20d366bd22d245</id>
+        <link href="https://github.com/yt-dlp/yt-dlp/issues/18367"/>
+        <updated>2027-01-02T15:47:04.094Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[hls downloader crashes when using --write-pages]]></title>
@@ -117,12 +123,6 @@
         <title type="html"><![CDATA[[CeskaTelevize] Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)]]></title>
         <id>link-46a446ea3606aac20459d9ab57f9f9c2</id>
         <link href="https://github.com/yt-dlp/yt-dlp/issues/12044"/>
-        <updated>2026-10-01T16:54:18.663Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[pbs] An extractor error has occurred. (caused by KeyError('title'))]]></title>
-        <id>link-c68e7b71cce83ba07aa49f3fa3beb36f</id>
-        <link href="https://github.com/yt-dlp/yt-dlp/issues/11514"/>
         <updated>2026-10-01T16:54:18.663Z</updated>
     </entry>
 </feed>

@@ -11,6 +11,13 @@
 			"retrieved": 1786984002677
 		},
 		{
+			"id": "link-a1474424103cea14fe20d366bd22d245",
+			"title": "Unable to download from ceskatelevize.cz",
+			"link": "https://github.com/yt-dlp/yt-dlp/issues/18367",
+			"contents": "",
+			"retrieved": 1798904824094
+		},
+		{
 			"id": "link-07fce8b07e07ba99fb92bf6ffb6c8b73",
 			"title": "hls downloader crashes when using --write-pages",
 			"link": "https://github.com/yt-dlp/yt-dlp/issues/17985",
@@ -133,13 +140,6 @@
 			"id": "link-46a446ea3606aac20459d9ab57f9f9c2",
 			"title": "[CeskaTelevize] Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)",
 			"link": "https://github.com/yt-dlp/yt-dlp/issues/12044",
-			"contents": "",
-			"retrieved": 1790873658663
-		},
-		{
-			"id": "link-c68e7b71cce83ba07aa49f3fa3beb36f",
-			"title": "[pbs] An extractor error has occurred. (caused by KeyError('title'))",
-			"link": "https://github.com/yt-dlp/yt-dlp/issues/11514",
 			"contents": "",
 			"retrieved": 1790873658663
 		}

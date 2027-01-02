@@ -4,38 +4,59 @@
 	"favicon": "https://www.notebookcheck.net/fileadmin/templates/nbc_v5/images/logo_nbc_small_shaded_interior_white.svg",
 	"elements": [
 		{
+			"id": "link-6915382748508f7fa1401585692bd68f",
+			"title": "A great deal for the price? Samsung Galaxy A27 5G review",
+			"link": "https://www.notebookcheck.net/Is-Samsung-taking-things-too-far-for-its-hit-series-Samsung-Galaxy-A27-5G-review.1493733.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A27_5G/Samsung_Galaxy_A27_5G_Test_2-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A27_5G/Samsung_Galaxy_A27_5G_Test_2-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A27_5G/Samsung_Galaxy_A27_5G_Test_2-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Samsung/Galaxy_A27_5G/Samsung_Galaxy_A27_5G_Test_2-q82-w480-h.webp\" width=\"3672\" height=\"2450\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">A great deal for the price? Samsung Galaxy A27 5G review</div>",
+			"retrieved": 1798904824094
+		},
+		{
+			"id": "link-e02c6af752a6cd864a92e0dad7586a83",
+			"title": "Teclast T70 Max review: A huge tablet with cellular connectivity",
+			"link": "https://www.notebookcheck.net/Teclast-T70-Max-review-A-14-5-inch-tablet-with-cellular-and-stylus-support-takes-after-Samsung-s-flagship.1493542.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Teclast/T70_Max/Test_Teclast_T70_Max_4-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Teclast/T70_Max/Test_Teclast_T70_Max_4-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Teclast/T70_Max/Test_Teclast_T70_Max_4-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Teclast/T70_Max/Test_Teclast_T70_Max_4-q82-w480-h.webp\" width=\"3750\" height=\"2493\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Teclast T70 Max review: A huge tablet with cellular connectivity</div>",
+			"retrieved": 1798904824094
+		},
+		{
 			"id": "link-2f569bdad3fcd18235a84f13c4e481cc",
 			"title": "A decent everyday laptop: Asus Vivobook S14 review",
 			"link": "https://www.notebookcheck.net/Asus-Vivobook-S14-S5408-review-A-decent-everyday-laptop-for-899.1494037.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Asus/Vivobook_S14_S5408/vivobook_s14_s5408_case_09-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Asus/Vivobook_S14_S5408/vivobook_s14_s5408_case_09-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Asus/Vivobook_S14_S5408/vivobook_s14_s5408_case_09-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 60vw, (max-width: 900px) 60vw, (max-width: 1200px) 60vw, 40vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Asus/Vivobook_S14_S5408/vivobook_s14_s5408_case_09-JPG-q82-w480-h.webp\" width=\"4032\" height=\"3024\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">A decent everyday laptop: Asus Vivobook S14 review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Asus/Vivobook_S14_S5408/vivobook_s14_s5408_case_09-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Asus/Vivobook_S14_S5408/vivobook_s14_s5408_case_09-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Asus/Vivobook_S14_S5408/vivobook_s14_s5408_case_09-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Asus/Vivobook_S14_S5408/vivobook_s14_s5408_case_09-JPG-q82-w480-h.webp\" width=\"4032\" height=\"3024\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">A decent everyday laptop: Asus Vivobook S14 review</div>",
 			"retrieved": 1798848251691
 		},
 		{
 			"id": "link-fb5849b5246b69c3811f35892819e1a8",
 			"title": "Double looks better: Xiaomi 18 Pro Max review",
 			"link": "https://www.notebookcheck.net/Two-displays-two-200-MP-cameras-and-27-hours-of-battery-life-Xiaomi-18-Pro-Max-review.1493162.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 40vw, (max-width: 900px) 40vw, (max-width: 1200px) 40vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089-q82-w480-h.webp\" width=\"1960\" height=\"1440\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Double looks better: Xiaomi 18 Pro Max review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089-q82-w480-h.webp\" width=\"1960\" height=\"1440\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Double looks better: Xiaomi 18 Pro Max review</div>",
 			"retrieved": 1798822469911
 		},
 		{
 			"id": "link-5f2d61f766ed4bdd8c8085e6488698e3",
 			"title": "3D printing: AI now designs your parts",
 			"link": "https://www.notebookcheck.net/How-disruptive-is-Claude-s-3D-designer-really-A-hands-on-review-and-a-free-alternative.1492767.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/claude3ddesign-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/claude3ddesign-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/claude3ddesign-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 30vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/claude3ddesign-q82-w480-h.webp\" width=\"3000\" height=\"1688\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">3D printing: AI now designs your parts</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/claude3ddesign-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/claude3ddesign-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/claude3ddesign-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/claude3ddesign-q82-w480-h.webp\" width=\"3000\" height=\"1688\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">3D printing: AI now designs your parts</div>",
 			"retrieved": 1798710595467
+		},
+		{
+			"id": "link-2ac4aed0b1ec6e6b330621e11e0d59a2",
+			"title": "Path of Exile 2 doesn't feel like 1.0 just yet",
+			"link": "https://www.notebookcheck.net/Path-of-Exile-2-version-0-6-is-excellent-Shame-GGG-decided-to-call-it-1-0.1489867.0.html",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/POE2-1.0-header-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/POE2-1.0-header-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/News/_nc5/POE2-1.0-header-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/News/_nc5/POE2-1.0-header-q82-w480-h.webp\" width=\"3840\" height=\"2160\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Path of Exile 2 doesn't feel like 1.0 just yet</div>",
+			"retrieved": 1798904824094
 		},
 		{
 			"id": "link-85fb8e12ed3e0f179ed1f849976a1803",
 			"title": "iQOO Pad Ultra review: Gaming with active cooling",
 			"link": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Vivo/iQOO_Pad_Ultra/Test_Iqoo_Pad_Ultra_Tablet_1-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Vivo/iQOO_Pad_Ultra/Test_Iqoo_Pad_Ultra_Tablet_1-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Vivo/iQOO_Pad_Ultra/Test_Iqoo_Pad_Ultra_Tablet_1-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Vivo/iQOO_Pad_Ultra/Test_Iqoo_Pad_Ultra_Tablet_1-q82-w480-h.webp\" width=\"6000\" height=\"4000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">iQOO Pad Ultra review: Gaming with active cooling</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Vivo/iQOO_Pad_Ultra/Test_Iqoo_Pad_Ultra_Tablet_1-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Vivo/iQOO_Pad_Ultra/Test_Iqoo_Pad_Ultra_Tablet_1-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Vivo/iQOO_Pad_Ultra/Test_Iqoo_Pad_Ultra_Tablet_1-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Vivo/iQOO_Pad_Ultra/Test_Iqoo_Pad_Ultra_Tablet_1-q82-w480-h.webp\" width=\"6000\" height=\"4000\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">iQOO Pad Ultra review: Gaming with active cooling</div>",
 			"retrieved": 1798549253476
 		},
 		{
 			"id": "link-65e3fbca67438ab5cd87fec6cf52eb86",
 			"title": "12 GB of VRAM for the RTX 5070: MSI Crosshair 16 Max review",
 			"link": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/MSI/Crosshair_16_Max_HX_E2WGXK/IMG_20261214_114210-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/MSI/Crosshair_16_Max_HX_E2WGXK/IMG_20261214_114210-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/MSI/Crosshair_16_Max_HX_E2WGXK/IMG_20261214_114210-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 33.34vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/MSI/Crosshair_16_Max_HX_E2WGXK/IMG_20261214_114210-q82-w480-h.webp\" width=\"4000\" height=\"2992\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">12 GB of VRAM for the RTX 5070: MSI Crosshair 16 Max review</div>",
+			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/MSI/Crosshair_16_Max_HX_E2WGXK/IMG_20261214_114210-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/MSI/Crosshair_16_Max_HX_E2WGXK/IMG_20261214_114210-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/MSI/Crosshair_16_Max_HX_E2WGXK/IMG_20261214_114210-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/MSI/Crosshair_16_Max_HX_E2WGXK/IMG_20261214_114210-q82-w480-h.webp\" width=\"4000\" height=\"2992\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">12 GB of VRAM for the RTX 5070: MSI Crosshair 16 Max review</div>",
 			"retrieved": 1798549253476
 		},
 		{
@@ -86,27 +107,6 @@
 			"link": "https://www.notebookcheck.net/Bluetooth-speakers-with-Auracast-and-3D-printing-options-CMF-Speaker-S-and-Speaker-M-review.1486512.0.html",
 			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/CMF/Speaker_S_and_Speaker_M/aPic_CMF_Speaker_S_and_M-4014-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/CMF/Speaker_S_and_Speaker_M/aPic_CMF_Speaker_S_and_M-4014-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/CMF/Speaker_S_and_Speaker_M/aPic_CMF_Speaker_S_and_M-4014-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/CMF/Speaker_S_and_Speaker_M/aPic_CMF_Speaker_S_and_M-4014-q82-w480-h.webp\" width=\"1960\" height=\"1440\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">A bargain for your ears? CMF Speaker S and Speaker M review</div>",
 			"retrieved": 1797955665757
-		},
-		{
-			"id": "link-1193abc270fd3a24e2dfaba57bbe5b59",
-			"title": "Acemagic F9A review: Surprisingly quiet cooling for the Ryzen AI Max+ 395",
-			"link": "https://www.notebookcheck.net/Acemagic-F9A-review-Strix-Halo-mini-PC-with-128-GB-of-RAM-is-quieter-than-its-rivals.1484343.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Acemagic/F9A/F9A_3-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Acemagic/F9A/F9A_3-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Acemagic/F9A/F9A_3-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Acemagic/F9A/F9A_3-q82-w480-h.webp\" width=\"3840\" height=\"2349\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">Acemagic F9A review: Surprisingly quiet cooling for the Ryzen AI Max+ 395</div>",
-			"retrieved": 1797869226042
-		},
-		{
-			"id": "link-6e9617870120f73633dc8e68eacb18ac",
-			"title": "An XXL power station on wheels: Aferiy P310 review",
-			"link": "https://www.notebookcheck.net/An-XXL-power-station-on-wheels-Aferiy-P310-hands-on-review.1483846.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/Aferiy-P310-Test-Teaser50-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/Aferiy-P310-Test-Teaser50-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/Aferiy-P310-Test-Teaser50-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Sonstiges/Torras25/Aferiy-P310-Test-Teaser50-q82-w480-h.webp\" width=\"1500\" height=\"1219\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">An XXL power station on wheels: Aferiy P310 review</div>",
-			"retrieved": 1797771000012
-		},
-		{
-			"id": "link-5516a00b736cc9d55158f59f2138d171",
-			"title": "This laptop symbolizes the RAM crisis",
-			"link": "https://www.notebookcheck.net/Another-western-market-laptop-with-a-YMTC-SSD-Lenovo-ThinkBook-14-G10-IWC-review.1478350.0.html",
-			"contents": "<picture><source srcset=\"/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w480-h.webp 480w, /fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w960-h.webp 960w, /fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w1440-h.webp 1440w\" sizes=\"(max-width: 355px) 100vw, (max-width: 600px) 50vw, (max-width: 900px) 25vw, (max-width: 1200px) 25vw, 25vw\" type=\"image/webp\"><img src=\"/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkBook_14_G10_IWC/Lenovo_ThinkBook14G10_teaser2-JPG-q82-w480-h.webp\" width=\"3845\" height=\"2903\" alt=\"\" loading=\"lazy\" decoding=\"async\"></picture><div class=\"intro_featured_bar_title\">This laptop symbolizes the RAM crisis</div>",
-			"retrieved": 1797684212464
 		}
 	]
 }
