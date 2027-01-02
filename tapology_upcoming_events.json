@@ -19,9 +19,9 @@
 		},
 		{
 			"id": "link-6e793ae8db09ba7bced5c1685bae6f94",
-			"title": "ONE Samurai 7 — 2027-01-16 03:30:00 -0500",
+			"title": "ONE Samurai 7 — 2027-01-16 03:00:00 -0500",
 			"link": "https://www.tapology.com/fightcenter/events/151527-one-samurai-7-kholmirzaev-vs-wakamatsu",
-			"contents": "<td class=\"w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed\">\n<a class=\"text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid\" href=\"/fightcenter/events/151527-one-samurai-7-kholmirzaev-vs-wakamatsu\">ONE Samurai 7</a>\n</td>\n<td class=\"w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6\">\n<abbr class=\"no-underline\" data-controller=\"timeago\" title=\"2027-01-16 03:30:00 -0500\">in 2 weeks</abbr>\n</td>",
+			"contents": "<td class=\"w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed\">\n<a class=\"text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid\" href=\"/fightcenter/events/151527-one-samurai-7-kholmirzaev-vs-wakamatsu\">ONE Samurai 7</a>\n</td>\n<td class=\"w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6\">\n<abbr class=\"no-underline\" data-controller=\"timeago\" title=\"2027-01-16 03:00:00 -0500\">in 2 weeks</abbr>\n</td>",
 			"retrieved": 1798329570853
 		},
 		{
@@ -53,11 +53,11 @@
 			"retrieved": 1798710595467
 		},
 		{
-			"id": "link-86a32274068b6aac78474dc519f5217b",
-			"title": "ACA 212 — 2027-01-30 08:00:00 -0500",
-			"link": "https://www.tapology.com/fightcenter/events/151383-aca-212-magomedov-vs-batalov",
-			"contents": "<td class=\"w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed\">\n<a class=\"text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid\" href=\"/fightcenter/events/151383-aca-212-magomedov-vs-batalov\">ACA 212</a>\n</td>\n<td class=\"w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6\">\n<abbr class=\"no-underline\" data-controller=\"timeago\" title=\"2027-01-30 08:00:00 -0500\">in 4 weeks</abbr>\n</td>",
-			"retrieved": 1798710595467
+			"id": "link-9b6d9ea059cde4ee69e51686a10a239d",
+			"title": "ONE Fight Night 51 — 2027-01-29 21:00:00 -0500",
+			"link": "https://www.tapology.com/fightcenter/events/152016-one-fight-night-51",
+			"contents": "<td class=\"w-9/12 py-1.5 pl-1 text-left text-xs leading-relaxed\">\n<a class=\"text-tap_3 border-b border-dotted border-tap_9 hover:text-tap_red hover:border-solid\" href=\"/fightcenter/events/152016-one-fight-night-51\">ONE Fight Night 51</a>\n</td>\n<td class=\"w-3/12 py-1.5 text-center text-xs leading-relaxed text-tap_6\">\n<abbr class=\"no-underline\" data-controller=\"timeago\" title=\"2027-01-29 21:00:00 -0500\">in 3 weeks</abbr>\n</td>",
+			"retrieved": 1798873261447
 		}
 	]
 }
